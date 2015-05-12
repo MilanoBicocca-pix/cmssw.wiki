@@ -86,7 +86,15 @@ means that the IOV is [500,586]
    git checkout -b YOUR_BRANCH_NAME
 ```
 
-* 
+* modify (if different) the analyze_d0_phi_cfg.py file as in [example](https://gist.github.com/sarafiorendi/ebc37283cd45adaa5604)
 
+  1. I added a TTree in BeamFitter.cc ([link](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2_sara/RecoVertex/BeamSpotProducer/src/BeamFitter.cc#L132)) in order to save the combined beamspot results from both fits for each LS
+
+* `cmsRun analyze_d0_phi_cfg.py`
+ 1. this will produce a root output file (containing the TTree) and a Beamspot.txt file containing the printed results for each LS fit
+
+
+
+  
 
 
