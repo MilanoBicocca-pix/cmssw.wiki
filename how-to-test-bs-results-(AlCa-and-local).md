@@ -29,6 +29,7 @@ _useful test to:
     ```
   2. in order to save the .txt file and the ntuples you need to change the corresponding input parameters in process.alcaBeamSpotProducer`
   3. output of this step: PromptCalibProd.root (input file for the next step), and, only if requested, BeamFit.txt (contains the BS result by lumi) and analyze_d0_phi.root (ntuple containing the input track parameters and d0_phi fit result by lumi (nb. it does not save the results of PVFitter))
+  4. a very simple code to produce comparisons can be found [here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2_sara/RecoVertex/BeamSpotProducer/test/plotTree.py)
 
 
 ### How to reproduce the IOV definition
