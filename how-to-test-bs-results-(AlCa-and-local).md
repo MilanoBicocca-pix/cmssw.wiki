@@ -1,0 +1,92 @@
+## How to reproduce the AlCa Beamspot workflow
+(following https://twiki.cern.ch/twiki/bin/viewauth/CMS/AlCaDBPCL#How_to_run_the_workflows_myself)
+
+using CMSSW Release CMSSW_7_4_0  
+
+### How to reproduce lumi-by-lumi fit results
+
+* `git cms-addpkg Configuration/DataProcessing`
+* don't need to run again step 1, you can use files from  
+/store/express/Tier0_PCLTest_SUPERBUNNIES_vocms047/StreamExpress/ALCARECO/TkAlMinBias-Express-v3/000/207/231/00000/ (you can skim interesting lumi-sections with [skim_cfg.py](https://gist.github.com/sarafiorendi/c83c9229c91196bf2cca#file-skim_cfg-py))
+* in order to check the lumi_by_lumi results you only need to run step 2 (_AlcaSkimming_):
+  1. obtain cfg file by doing  
+    ```
+   python RunAlcaSkimming.py --scenario pp --lfn file:outputStep1.root --global-tag GR_E_V37 --skims PromptCalibProd 
+    ```  
+  and then replace in RunAlcaSkimmingCfg.py  
+`process.GlobalTag ... `  
+  with
+  
+    ```
+    process.load('Configuration.StandardSequences.FrontierConditions_GlobalTag_condDBv2_cff')
+    from Configuration.AlCa.GlobalTag_condDBv2 import GlobalTag
+    process.GlobalTag = GlobalTag(process.GlobalTag, 'auto:com10', '')
+    ```
+  2. in order to save the .txt file and the ntuples you need to change the corresponding input parameters in process.alcaBeamSpotProducer`
+  3. output of this step: PromptCalibProd.root (input file for the next step), and, only if requested, BeamFit.txt (contains the BS result by lumi) and analyze_d0_phi.root (ntuple containing the input track parameters and d0_phi fit result by lumi (nb. it does not save the results of PVFitter))
+
+
+### How to reproduce the IOV definition
+
+* in the AlCa workflow, this is performed by AlcaBeamSpotManager  
+(https://github.com/cms-sw/cmssw/blob/CMSSW_7_5_X/Calibration/TkAlCaRecoProducers/src/AlcaBeamSpotManager.cc)
+* it can be run in a standalone way in order to have access to interesting information
+* `git cms-addpkg Calibration/TkAlCaRecoProducers`
+* modify the `Alca_BeamSpot_Harvester.py` file in the `test` folder in order to:
+  1. run on the output file of AlcaStep 2 (PromptCalibProd.root) 
+  2. use the same GT definition
+  3. configure the MessageLogger in order to have the relevant information said in the log file. My messageLogger cfg is  
+
+    ```process.load("FWCore.MessageLogger.MessageLogger_cfi")
+       process.MessageLogger = cms.Service("MessageLogger",
+       destinations   = cms.untracked.vstring('detailedInfo'),
+       detailedInfo   = cms.untracked.PSet(
+                        threshold = cms.untracked.string('INFO') 
+       ),
+       suppressInfo       = cms.untracked.vstring(
+                                   'source', 
+                                   'CondDBCommon',
+                                   'GlobalTag', 
+                                   'PoolDBOutputService', 
+                                   'edmtome_step', 
+                                   'validationpreprodHarvesting',
+								   'validationprodHarvesting',   
+								   'dqmHarvesting',              
+								   'validationHarvesting',       
+								   'validationHarvestingFS',     
+								   'dqmHarvestingPOG',           
+								   'dqmsave_step',               
+                                    ),
+)
+```
+  4. Then run Alca_BeamSpot_Harvester.py, this will produce a log file named detailedInfo.log containing the result of the BS fit for each lumisection and the IOV definitions, together with the reason for the "eventual" split between LS. Please note that  
+`Weighted BeamSpot will span lumi 500 to 587`  
+means that the IOV is [500,586]
+
+
+
+
+
+
+
+
+## How to test the BS results (without running the AlCa wf)
+
+* Initialize your working area
+
+```
+   cmsrel CMSSW_7_4_0
+   cd CMSSW_7_4_0/src/
+   cmsenv
+   git init
+   git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
+   git fetch mib
+   git config core.sparsecheckout true
+   echo RecoVertex/BeamSpotProducer >> .git/info/sparse-checkout
+   git checkout -b YOUR_BRANCH_NAME
+```
+
+* 
+
+
+
