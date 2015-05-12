@@ -1,5 +1,5 @@
 Here I can compare **lumiByLumi** results for all the variables extracted from the BS fit.  
-Results are [here](https://fiorendi.web.cern.ch/fiorendi/BeamSpot/StreamExpress_Replay_207231/)  
+Some results are [here](https://fiorendi.web.cern.ch/fiorendi/BeamSpot/StreamExpress_Replay_207231/)  
 
 ***
 
