@@ -69,6 +69,8 @@ _useful test to:
 `Weighted BeamSpot will span lumi 500 to 587`  
 means that the IOV is [500,586]
 
+* **NB** In the current AlCaManager code there is an inconsistency (bug) when creating a new IOV because of max_lumi limit reached ([link](https://github.com/cms-sw/cmssw/blob/CMSSW_7_5_X/Calibration/TkAlCaRecoProducers/src/AlcaBeamSpotManager.cc#L141)). The lumi_counter is not properly reset to zero after a new IOV has been opened but it is set to 1 ([here](https://github.com/cms-sw/cmssw/blob/CMSSW_7_5_X/Calibration/TkAlCaRecoProducers/src/AlcaBeamSpotManager.cc#L308)), therefore the max_lumi limit is actually 59 (it is "really" 60 only the first time we get into this clause).
+In order to fix this, you can just change this line (308) to `if (!docreate) ++countlumi;` 
 
 
 
