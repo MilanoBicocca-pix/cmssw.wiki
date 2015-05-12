@@ -100,5 +100,8 @@ means that the IOV is [500,586]
 
 
 
-  
+# Results of the performed checks
 
+See [here](https://github.com/MilanoBicocca-pix/cmssw/wiki/results-of-the-comparison-between-AlCaBeamSpotProducer-and-BeamSpotProducer) for the comparison of the results from the AlCa workflow and the "local" BeamSpotProducer   
+
+See [here](https://github.com/MilanoBicocca-pix/cmssw/wiki/results-of-the-comparison-between-StreamExpress-and-Replay) for the comparison of the StreamExpress and Replay results 
