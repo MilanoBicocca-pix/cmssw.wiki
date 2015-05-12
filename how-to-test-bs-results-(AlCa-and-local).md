@@ -3,6 +3,11 @@
 
 using CMSSW Release CMSSW_7_4_0  
 
+_useful test to:  
+1. have access to lumi_by_lumi fit results  
+2. check if our configuration (track selection, ...) is compliant with what is run centrally  
+3. check if the python code we have to create the IOV performs in the same way as the c++ one that is   used in the PCL_   
+
 ### How to reproduce lumi-by-lumi fit results
 
 * `git cms-addpkg Configuration/DataProcessing`
@@ -70,7 +75,7 @@ means that the IOV is [500,586]
 
 
 
-## How to test the BS results (without running the AlCa wf)
+## How to test the BS results (locally, without running the AlCa workflow)
 
 * Initialize your working area
 
