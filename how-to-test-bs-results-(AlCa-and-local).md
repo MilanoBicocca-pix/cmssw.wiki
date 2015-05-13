@@ -104,7 +104,8 @@ In order to fix this, you can just change this line (308) to `if (!docreate) ++c
  1. this will produce a root output file (containing the TTree) and a Beamspot.txt file containing the printed results for each LS fit
 
 * in order to test the IOV creation:
-  1. copy in your working area the DCS json file
+  1. copy in your working area the DCS json file from  
+`/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions12/8TeV/DCSOnly/json_DCSONLY.txt`
   1. modify accordingly this [file](https://gist.github.com/sarafiorendi/7040a491cbb294c65d7d) and run it with `python File.py`
   1. this script will print out the LS-intervals corresponding to the IOV splitting
 
