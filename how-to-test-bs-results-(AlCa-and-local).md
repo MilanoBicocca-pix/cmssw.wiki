@@ -92,6 +92,7 @@ In order to fix this, you can just change this line (308) to `if (!docreate) ++c
    git config core.sparsecheckout true
    echo RecoVertex/BeamSpotProducer >> .git/info/sparse-checkout
    git checkout -b YOUR_BRANCH_NAME
+   git merge mib/CMSSW_7_5_X_Minuit2_sara 
 ```
 
 * modify (if different) the analyze_d0_phi_cfg.py file as in [example](https://gist.github.com/sarafiorendi/ebc37283cd45adaa5604)
