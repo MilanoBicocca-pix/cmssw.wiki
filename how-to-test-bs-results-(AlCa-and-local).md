@@ -18,7 +18,7 @@ _useful test to:
     ```
    python RunAlcaSkimming.py --scenario pp --lfn file:outputStep1.root --global-tag GR_E_V37 --skims PromptCalibProd 
     ```  
-  and then replace in RunAlcaSkimmingCfg.py  
+    then replace in RunAlcaSkimmingCfg.py  
 `process.GlobalTag ... `  
   with
   
@@ -27,6 +27,7 @@ _useful test to:
     from Configuration.AlCa.GlobalTag_condDBv2 import GlobalTag
     process.GlobalTag = GlobalTag(process.GlobalTag, 'auto:com10', '')
     ```
+  and change the process name by modifying `process = cms.Process("ALCA")` to  `process = cms.Process("ALCAREDO")`
   2. in order to save the .txt file and the ntuples you need to change the corresponding input parameters in process.alcaBeamSpotProducer`
   3. output of this step: PromptCalibProd.root (input file for the next step), and, only if requested, BeamFit.txt (contains the BS result by lumi) and analyze_d0_phi.root (ntuple containing the input track parameters and d0_phi fit result by lumi (nb. it does not save the results of PVFitter))
   4. a very simple code to produce comparisons can be found [here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2_sara/RecoVertex/BeamSpotProducer/test/plotTree.py)
