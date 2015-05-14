@@ -75,7 +75,9 @@ _useful test to:
                                     ),
 )
 ```
-  4. Then run Alca_BeamSpot_Harvester.py, this will produce a log file named detailedInfo.log containing the result of the BS fit for each lumisection and the IOV definitions, together with the reason for the "eventual" split between LS. Please note that  
+  
+  4. In `process.PoolDBOutputService`, modify `record = cms.string('BeamSpotObjectsRcd')` to `record = cms.string('BeamSpotObjectsRcdByLumi')` 
+  5. Then run Alca_BeamSpot_Harvester.py, this will produce a log file named detailedInfo.log containing the result of the BS fit for each lumisection and the IOV definitions, together with the reason for the "eventual" split between LS. Please note that  
 `Weighted BeamSpot will span lumi 500 to 587`  
 means that the IOV is [500,586]
 
