@@ -10,13 +10,13 @@ _useful test to:
 
 ### How to reproduce lumi-by-lumi fit results
 
-* `git cms-addpkg Configuration/DataProcessing`
+* `git cms-addpkg Configuration/DataProcessing` and go into `Configuration/DataProcessing/test` directory
 * don't need to run again step 1, you can use files from  
 /store/express/Tier0_PCLTest_SUPERBUNNIES_vocms047/StreamExpress/ALCARECO/TkAlMinBias-Express-v3/000/207/231/00000/ (you can skim interesting lumi-sections with [skim_cfg.py](https://gist.github.com/sarafiorendi/c83c9229c91196bf2cca#file-skim_cfg-py))
 * in order to check the lumi_by_lumi results you only need to run step 2 (_AlcaSkimming_):
   1. obtain cfg file by doing  
     ```
-   python RunAlcaSkimming.py --scenario pp --lfn file:outputStep1.root --global-tag GR_E_V37 --skims PromptCalibProd 
+   python RunAlcaSkimming.py --scenario pp --lfn file:youtInputFile.root --global-tag GR_E_V37 --skims PromptCalibProd 
     ```  
     then replace in RunAlcaSkimmingCfg.py  
 `process.GlobalTag ... `  
