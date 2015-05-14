@@ -11,8 +11,10 @@ _useful test to:
 ### How to reproduce lumi-by-lumi fit results
 
 * `git cms-addpkg Configuration/DataProcessing` and go into `Configuration/DataProcessing/test` directory
+
 * don't need to run again step 1, you can use files from  
 /store/express/Tier0_PCLTest_SUPERBUNNIES_vocms047/StreamExpress/ALCARECO/TkAlMinBias-Express-v3/000/207/231/00000/ (you can skim interesting lumi-sections with [skim_cfg.py](https://gist.github.com/sarafiorendi/c83c9229c91196bf2cca#file-skim_cfg-py))
+
 * in order to check the lumi_by_lumi results you only need to run step 2 (_AlcaSkimming_):
   1. obtain cfg file by doing  
     ```
@@ -34,7 +36,10 @@ _useful test to:
     3. `SaveNtuple = true` will save a TTree containing the parameters of all the tracks considered to perform the d0_phi fit (before any selection is applied) 
     4. `SavePVVertices = true` will save a TTree containing the parameters of all the PV considered to perform the PV fit 
   3. output of this step: PromptCalibProd.root (input file for the next step), and, only if requested, BeamFit.txt (contains the BS result by lumi) and analyze_d0_phi.root (ntuple containing the input track parameters, input PV parameters and d0_phi fit result by lumi (nb. there is no TTree with the BS results from PVFitter))
-  4. a very simple code to produce comparisons can be found [here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2_sara/RecoVertex/BeamSpotProducer/test/plotTree.py)
+
+* a very simple code to produce comparisons between two ntuples (for example the one produced following these instructions and the one produced following [the "local" workflow](https://github.com/MilanoBicocca-pix/cmssw/wiki/how-to-test-bs-results-%28AlCa-and-local%29#how-to-test-the-bs-results-locally-without-running-the-alca-workflow)) can be found [here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2_sara/RecoVertex/BeamSpotProducer/test/plotTree.py)
+  1. usage is `python -i plotTree.py`
+  2. you should modify the input file names to match your own ones and the TTree name into "fitResults" 
 
 
 ### How to reproduce the IOV definition
