@@ -7,6 +7,7 @@ You have to look into:
 Service: Offline  
 Workspace: Everything  
 Folder: AlcaBeamMonitor/Validation and AlcaBeamMonitor/Debug  
+Run: choose your favorite one
 
 You should see something like:
 https://fiorendi.web.cern.ch/fiorendi/Schermata%202015-06-03%20alle%2016.49.04.pdf
