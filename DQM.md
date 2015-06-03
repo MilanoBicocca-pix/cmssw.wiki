@@ -17,8 +17,8 @@ https://fiorendi.web.cern.ch/fiorendi/Schermata%202015-06-03%20alle%2016.49.04.p
 ***
 
 _BeamSpotFit or BeamSpot_: our fit  
-_Primary Vertex_: gaussian fit to the PV distribution  
-_Scalers_: online BS with pixel tracks  
+_Primary Vertex_: gaussian fit to the projections of the PV distribution (no correlations)  
+_Scalers_: online BS with pixel tracks (if scalers does not converge, it uses the DataBase value)
 
 _DataBase_:  
 in the Express Line it should be the beamspot fit average on the previous run  
@@ -26,6 +26,8 @@ in the PromptReco (MinimumBias/**PromptReco) it is the beamspot fit IOV of this 
 
 
 
+
+To check if the processing of the run is finished, you can check the corresponding run in the online service and compare the # of LS with what you have in the offline run. Alternatively, you can use the [RunSummary](https://cmswbm.web.cern.ch/cmswbm/cmsdb/servlet/RunSummary) and enter the run number.
 
 
 
