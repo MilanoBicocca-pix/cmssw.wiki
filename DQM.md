@@ -21,5 +21,10 @@ _Scalers_: online BS with pixel tracks
 
 _DataBase_:  
 in the Express Line it should be the beamspot fit average on the previous run  
-in the PromptReco it is the beamspot fit IOV of this run 
+in the PromptReco (MinimumBias/**PromptReco) it is the beamspot fit IOV of this run 
+
+
+
+
+
 
