@@ -1,0 +1,33 @@
+How to reproduce results on the 0T MC:
+
+```
+cmsrel CMSSW_7_4_4
+cd CMSSW_7_4_4/src
+cmsenv
+git cms-addpkg RecoVertex/BeamSpotProducer
+git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
+git fetch mib
+git checkout mib/CMSSW_7_4_4_from_official RecoVertex/BeamSpotProducer/test/analyze_d0_phi_cfg_0TMC.py
+git checkout mib/CMSSW_7_4_4_from_official RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py
+cd RecoVertex/BeamSpotProducer/test/
+cmsRun analyze_d0_phi_cfg_0TMC.py
+```
+
+This will create a file named BeamFit_0T_RelVal_50ns.txt.
+Open this file and remove the first four lines (i.e. remove:
+```
+Runnumber 1
+BeginTimeOfFit 1970.01.01 00:00:00 GMT 0
+EndTimeOfFit 1970.01.01 00:00:00 GMT 0
+LumiRange 1 - 90
+```
+
+If you ant to produce a .db file, open the python file write2DB_0T_MC.py and modify it choosing the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_4_from_official/RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py#L13)), the name of the input txt file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_4_from_official/RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py#L41)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_4_from_official/RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py#L29))
+
+Now do 
+```
+cmsRun write2DB_0T_MC.py
+```
+
+You will have a .db file in your directory.
+To check if the stored values do agree with your previous txt file, you can run the script readDB.py modifying the input file and the tag accordingly.
