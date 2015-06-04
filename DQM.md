@@ -2,7 +2,19 @@ The web page is
 
 https://cmsweb.cern.ch/dqm/offline
 
-You have to look into:
+You have to make sure you are looking at the proper stream and dataset.
+It should be something like:
+/StreamExpress/Run2015A-Express-v1/DQMIO
+
+IF it is not like that you have to click on the name of the dataset and perform a search looking for:
+
+/StreamExpress/Run2015A-Express
+
+(it may take a while to display the list of dataset ...)
+
+and then select the dataset of interest.
+
+then you can go to:
 
 Workspace: Everything  
 Folder: AlcaBeamMonitor/Validation and AlcaBeamMonitor/Debug  
@@ -17,11 +29,10 @@ _BeamSpotFit or BeamSpot_: our fit (present only under AlcaBeamMonitor/Debug)
 
 _Primary Vertex_: gaussian fit to the projections of the PV distribution (no correlations)  
 
-_Scalers_: online BS with pixel tracks (if scalers does not converge, it uses the DataBase value)
+_Scalers_: online BS with pixel tracks (if scalers does not converge, it uses the DataBase value, which is the values uploaded by our fit in the previous Run)
 
 _DataBase_:  
 in the [StreamExpress](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.35.59.png) it should be the beamspot fit average on the previous run 
-in the [PromptReco](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.36.46.png) (/MinimumBias/**PromptReco) it is the beamspot fit IOV of this run 
+in the [PromptReco](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.36.46.png) (/MinimumBias/**PromptReco) it is the beamspot fit IOV of this run as computed during the PCL of the related express stream for the same Run. 
 
 To check if the processing of the run is finished, you can check the corresponding run in the online service and compare the # of LS with what you have in the offline run. Alternatively, you can use the [RunSummary](https://cmswbm.web.cern.ch/cmswbm/cmsdb/servlet/RunSummary) and enter the run number.
-
