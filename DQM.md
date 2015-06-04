@@ -1,10 +1,9 @@
 The web page is 
 
-https://cmsweb.cern.ch/dqm/online/
+https://cmsweb.cern.ch/dqm/offline
 
 You have to look into:
 
-Service: Offline  
 Workspace: Everything  
 Folder: AlcaBeamMonitor/Validation and AlcaBeamMonitor/Debug  
 Run: choose your favorite one
