@@ -25,16 +25,19 @@ You should see something like [this](https://fiorendi.web.cern.ch/fiorendi/image
 
 ***
 
-**_BeamSpotFit or BeamSpot_**: our fit (present only under AlcaBeamMonitor/Debug)
+**_BeamFit or BeamSpotFit_**:  
+our fit (present only under AlcaBeamMonitor/Debug)
 
-**_Primary Vertex_**: it is the result of our 3D fit to the PV distribution (from PVFitter.cc). 
+**_Primary Vertex_**:  
+it is the result of our 3D fit to the PV distribution (from PVFitter.cc). 
 
-**_Scalers_**: (since 2015) it is the result of our 3D fit to the PV distribution. These PVs are built using tracks given full track reconstruction with the first iteration seeding.
+**_Scalers_**:  
+(since 2015) it is the result of our 3D fit to the PV distribution. These PVs are built using tracks given by full track reconstruction with the first iteration seeding.
 
 (FIXME! is this seeded by ideal BS (0,0,0) / DataBase BS / pixel?!)
 
 **_DataBase_**:  
-in the [StreamExpress](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.35.59.png) it should be the beamspot fit average on the previous run 
-in the [PromptReco](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.36.46.png) (/MinimumBias/**PromptReco) it is the beamspot fit IOV of this run as computed during the PCL of the related express stream for the same Run. 
+in the [StreamExpress](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.35.59.png) it is the average beamspot position (and widths) of the last IoV of the previous Run.  
+In the [PromptReco](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.36.46.png) (/MinimumBias/**PromptReco) it is the average beamspot position (and widths) for  each IoV of this Run as computed during the Prompt Calibration Loop of the corresponding StreamExpress Run. 
 
 To check if the processing of the run is finished, you can check the corresponding run in the online service and compare the # of LS with what you have in the offline run. Alternatively, you can use the [RunSummary](https://cmswbm.web.cern.ch/cmswbm/cmsdb/servlet/RunSummary) and enter the run number.
