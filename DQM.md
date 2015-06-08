@@ -25,13 +25,15 @@ You should see something like [this](https://fiorendi.web.cern.ch/fiorendi/image
 
 ***
 
-_BeamSpotFit or BeamSpot_: our fit (present only under AlcaBeamMonitor/Debug)
+**_BeamSpotFit or BeamSpot_**: our fit (present only under AlcaBeamMonitor/Debug)
 
-_Primary Vertex_: gaussian fit to the projections of the PV distribution (no correlations)  
+**_Primary Vertex_**: it is the result of our 3D fit to the PV distribution (from PVFitter.cc). 
 
-_Scalers_: online BS with pixel tracks (if scalers does not converge, it uses the DataBase value, which is the values uploaded by our fit in the previous Run)
+**_Scalers_**: (since 2015) it is the result of our 3D fit to the PV distribution. These PVs are built using tracks given full track reconstruction with the first iteration seeding.
 
-_DataBase_:  
+(FIXME! is this seeded by ideal BS (0,0,0) / DataBase BS / pixel?!)
+
+**_DataBase_**:  
 in the [StreamExpress](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.35.59.png) it should be the beamspot fit average on the previous run 
 in the [PromptReco](https://fiorendi.web.cern.ch/fiorendi/images_bs/Schermata%202015-06-03%20alle%2017.36.46.png) (/MinimumBias/**PromptReco) it is the beamspot fit IOV of this run as computed during the PCL of the related express stream for the same Run. 
 
