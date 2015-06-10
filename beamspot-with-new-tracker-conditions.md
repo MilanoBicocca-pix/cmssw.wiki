@@ -9,7 +9,7 @@ Log for changes follow.
 
 ***
 
-The updated config file is 
+The updated config file has been committed with 
 https://github.com/MilanoBicocca-pix/cmssw/commit/dbf7378d5ea73a7af799b732d5dbcdb0fa537c66
 
 What changed (apart from some re-ordering and the input file):  
