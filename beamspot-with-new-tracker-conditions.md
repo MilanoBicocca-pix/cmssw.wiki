@@ -17,6 +17,8 @@ What changed (apart from some re-ordering and the input file):
 _**General changes:**_
   * removed the lines concerning hltLevel1GTSeed: it is not needed for this workflow
   * modified the part about GT in order to correctly connect to conDBv2
+  * modified loading of the magnet conditions in order to read it directly from the DB 
+  * modified loading of the geometry conditions
 
 _**Track refit:**_
   * added  
