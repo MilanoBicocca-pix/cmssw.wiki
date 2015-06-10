@@ -1,11 +1,7 @@
-Use the cfg file
-RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py
-you can find in the branch CMSSW_7_5_X_Minuit2_sara
+Updated cfg file 
+RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py can be found in the branch CMSSW_7_4_X_june10_alignement or CMSSW_7_5_X_Minuit2_sara
 
-
-It has been modified wrt to what was previously in the release.
-Log for changes follow.
-
+It has been modified wrt to what is now in the release.
 
 ***
 
