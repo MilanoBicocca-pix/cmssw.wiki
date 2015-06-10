@@ -62,6 +62,7 @@ blablabla
 ```
 process.offlinePrimaryVerticesFromRefittedTrks.TkFilterParameters.maxD0Significance             = 5.0 
 process.offlinePrimaryVerticesFromRefittedTrks.TkFilterParameters.minPixelLayersWithHits        = 2    
+process.offlinePrimaryVerticesFromRefittedTrks.vertexCollections.maxDistanceToBeam              = 1
 ```  
 to be consistent with what is done in the standard reco ([config is here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2/RecoVertex/PrimaryVertexProducer/python/OfflinePrimaryVertices_cfi.py))
 
