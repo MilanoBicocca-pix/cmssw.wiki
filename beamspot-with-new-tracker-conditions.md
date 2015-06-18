@@ -6,7 +6,7 @@ It has been modified wrt to what is now in the release.
 ***
 
 The updated config file has been committed with 
-https://github.com/MilanoBicocca-pix/cmssw/commit/dbf7378d5ea73a7af799b732d5dbcdb0fa537c66
+https://github.com/MilanoBicocca-pix/cmssw/blob/c8188465500338585afa84310e06766fa35e8479/RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py
 
 What changed (apart from some re-ordering and the input file):  
 
@@ -18,18 +18,7 @@ _**General changes:**_
 
 _**Track refit:**_
   * added  
-`process.load('RecoTracker.MeasurementDet.MeasurementTrackerEventProducer_cfi') `  needed to produce some missing products. 
-  * Consequently, also added (only needed if you run on ALCARECO files)     
-`process.MeasurementTrackerEvent.stripClusterProducer = 'ALCARECOTkAlMinBias'
- process.MeasurementTrackerEvent.pixelClusterProducer = 'ALCARECOTkAlMinBias'  
- process.MeasurementTrackerEvent.inactivePixelDetectorLabels = cms.VInputTag()
- process.MeasurementTrackerEvent.inactiveStripDetectorLabels = cms.VInputTag()`  
-The last two lines are needed to prevent getting this warning  
-```
-%MSG-e MissingProduct:  MeasurementTrackerEventProducer:MeasurementTrackerEvent  10-Jun-2015 12:38:33 CEST Run: 246959 Event: 35154969
-I fail to get the list of inactive pixel modules, because of 4.2/4.4 event content change.
-%MSG
-```
+`process.TrackRefitter.NavigationSchool = ''`  
 
 _**PV refit:**_ 
   * added    
@@ -48,7 +37,7 @@ _**PV refit:**_
   ``` 
 
   * in the new reconstruction sequence, the old `offlinePrimaryVertices` producer has been renamed and a new sequence (called in the same way offlinePrimaryVertices) is introduced. This is done [here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_5_X_Minuit2/RecoVertex/Configuration/python/RecoVertex_cff.py).  
-To be safe, I replaced the loading of offlinePrimaryVertices with  
+To be safe, the loading of offlinePrimaryVertices has been replaced with  
  
 `from RecoVertex.PrimaryVertexProducer.OfflinePrimaryVertices_cfi import offlinePrimaryVertices
 process.offlinePrimaryVerticesFromRefittedTrks  = offlinePrimaryVertices.clone()`
