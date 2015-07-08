@@ -31,3 +31,24 @@ cmsRun write2DB_0T_MC.py
 
 You will have a .db file in your directory.
 To check if the stored values do agree with your previous txt file, you can run the script readDB.py modifying the input file and the tag accordingly.
+
+In order to upload the .db file to dropbox, follow the instructions on 
+https://twiki.cern.ch/twiki/bin/viewauth/CMS/DropBox
+
+The final .txt file should be something like
+```
+{
+    "destinationDatabase": "oracle://cms_orcon_prod/CMS_COND_31X_BEAMSPOT",
+    "destinationTags": {
+        "BeamSpotObjects_0TdNdEtaCollision2015_v0_mc": {
+            "dependencies": {},
+            "synchronizeTo": "offline"
+        }
+    },
+    "inputTag": "BeamSpotObjects_0TdNdEtaCollision2015_v0_mc",
+    "since": null,
+    "userText": "Beamspot as measured in data, run 247324, LS88-311, special dNdEta run, 0 Tesla"
+}
+```
+
+
