@@ -14,7 +14,8 @@ cmsRun analyze_d0_phi_2015_cfg.py
 
 Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
 
-
+NB. The .txt output file is not re-created every time you run the cfg, but the results are appended at the end of the file.
+If you run twice the same cfg, make sure not to have duplicate entries in the payload.txt.
 
 
 
@@ -78,4 +79,3 @@ The final .txt file should be something like
     "userText": "Beamspot as measured in data, run 247324, LS88-311, special dNdEta run, 0 Tesla"
 }
 ```
-
