@@ -1,4 +1,4 @@
-Instruction to rerun the beamspot calculation on a given sample:
+**Instructions to rerun the beamspot calculation on a given sample:**
 
 ```
 cmsrel CMSSW_7_4_6_patch5
@@ -15,8 +15,17 @@ cmsRun analyze_d0_phi_2015_cfg.py
 Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
 
 
+
+
+
+
+***
+
+***
+
 *** 
-The following is what have been done in June 2015 to run on 0T MC.
+**The following is what have been done in June 2015 to run on 0T MC.**  
+
 How to reproduce results on the 0T MC:
 
 ```
