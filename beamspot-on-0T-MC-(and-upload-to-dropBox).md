@@ -16,7 +16,10 @@ cmsRun analyze_d0_phi_2015_cfg.py
 ```
 
 Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
-The input data can be found on [https://cmsweb.cern.ch/das/](https://cmsweb.cern.ch/das/).
+The location of input data can be found on [https://cmsweb.cern.ch/das/](https://cmsweb.cern.ch/das/).
+(Input data format is something like  
+/RelValMinBias_13/CMSSW_7_4_6_patch5-TkAlMinBias-74X_mcRun2_startup_realisticBS_Queue-v1/ALCARECO
+)
 
 NB. The .txt output file is not re-created every time you run the cfg, but the results are appended at the end of the file.
 If you run twice the same cfg, make sure not to have duplicate entries in the payload.txt.
