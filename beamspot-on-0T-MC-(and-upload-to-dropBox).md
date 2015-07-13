@@ -1,3 +1,22 @@
+Instruction to rerun the beamspot calculation on a given sample:
+
+```
+cmsrel CMSSW_7_4_6_patch5
+cd CMSSW_7_4_6_patch5/src
+cmsenv
+git cms-addpkg RecoVertex/BeamSpotProducer
+git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
+git fetch mib
+git checkout mib/CMSSW_7_4_X_master_dev RecoVertex/BeamSpotProducer/test/analyze_d0_phi_2015_cfg.py
+cd RecoVertex/BeamSpotProducer/test/
+cmsRun analyze_d0_phi_2015_cfg.py
+```
+
+Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
+
+
+*** 
+The following is what have been done in June 2015 to run on 0T MC.
 How to reproduce results on the 0T MC:
 
 ```
@@ -50,5 +69,4 @@ The final .txt file should be something like
     "userText": "Beamspot as measured in data, run 247324, LS88-311, special dNdEta run, 0 Tesla"
 }
 ```
-
 
