@@ -7,12 +7,16 @@ cmsenv
 git cms-addpkg RecoVertex/BeamSpotProducer
 git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
 git fetch mib
-git checkout mib/CMSSW_7_4_X_master_dev RecoVertex/BeamSpotProducer/test/analyze_d0_phi_2015_cfg.py
-cd RecoVertex/BeamSpotProducer/test/
+git checkout -b CMSSW_7_4_X_master_dev
+git merge mib/CMSSW_7_4_X_master_dev
+cd RecoVertex/BeamSpotProducer/
+sc
+cd test
 cmsRun analyze_d0_phi_2015_cfg.py
 ```
 
 Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
+The input data can be found on [https://cmsweb.cern.ch/das/](https://cmsweb.cern.ch/das/).
 
 NB. The .txt output file is not re-created every time you run the cfg, but the results are appended at the end of the file.
 If you run twice the same cfg, make sure not to have duplicate entries in the payload.txt.
