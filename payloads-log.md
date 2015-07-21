@@ -35,11 +35,11 @@ made by Marco
 userText: Beamspot as measured on RelValMinBias samples with fixed input Realistic50ns13TeVCollision conditions
 `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracks_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`  
 with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1 + beamspot from 
-/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db → same as BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc but with sigmaZ = 5.3 by hand
+/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db (same as BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc but with sigmaZ = 5.3 by hand)
 
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v5_mc_:        
 userText: reco bs as measured on relval with startup scenario and realistic bs position
-`BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracksWithMCRUN2_74_V8_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`
+`BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracksWithMCRUN2_74_V8_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`  
 with track/vertices refit using MCRUN2_74_V8 + beamspot from 
 /afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db 
