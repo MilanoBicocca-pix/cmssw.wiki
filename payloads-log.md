@@ -1,0 +1,45 @@
+all .txt. files are in  
+`/afs/cern.ch/work/f/fiorendi/public/beamspot_payload_dropbox`
+
+
+***
+
+* _BeamSpotObjects_0TdNdEtaCollision2015_v0_mc_:  
+userText: Beamspot as measured in data, run 247324, LS88-311, special dNdEta run, 0 Tesla  
+file: `bs_weighted_results_247324_onePerRun_onFitEvery10LS_forDB.txt`  
+no track/vertices refit
+
+* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v0_mc_:       
+userText: Beamspot as measured in data, fill 3857-3858, 0 Tesla  
+file: `bs_weighted_average_only_last_two_fills_forDB.txt`  
+with track/vertices refit:  
+TrackerAlignmentErrorRcd: TrackerAlignment_v12_offline  
+TrackerSurfaceDeformationRcd: TrackerSurfaceDeformations_v5_offline  
+SiPixelTemplateDBObjectRcd: SiPixelTemplateDBObject_0T_2015_v1_hltvalidation  
+
+* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v1_mc_:         
+userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision conditions   `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_Run1_forDB.txt`  
+no track/vertices refit  
+→ wrong vtx smearing in input to the relval sample
+
+* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v2_mc_:  
+userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision cand 74X_mcRun2_startup_realisticBS_v1 conditions `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracks_forDB.txt`  
+with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1  
+→ wrong vtx smearing in input to the relval sample
+
+* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc_:  
+made by Marco  
+→ use `bs_weighted_average_only_last_two_fills_forDB.txt` and change vtx coordinate to what measured in data + correct pixel coordinate shift  (sigmaZ remains 4.2 )
+
+* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v4_mc_:         
+userText: Beamspot as measured on RelValMinBias samples with fixed input Realistic50ns13TeVCollision conditions
+`BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracks_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`  
+with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1 + beamspot from 
+/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db → same as BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc but with sigmaZ = 5.3 by hand
+
+
+* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v5_mc_:        
+userText: reco bs as measured on relval with startup scenario and realistic bs position
+`BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracksWithMCRUN2_74_V8_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`
+with track/vertices refit using MCRUN2_74_V8 + beamspot from 
+/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db 
