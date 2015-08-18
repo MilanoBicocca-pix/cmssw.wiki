@@ -21,3 +21,9 @@ Beamspot in Run 2015A
 https://goo.gl/ON9QDX  
 and followup  
 https://goo.gl/YMzsNx
+
+_@Approval session for EPS, 21/07/2015_  
+Beamspot in Run2015B  
+https://goo.gl/U1z2H1  
+and followup with also 2015A  
+https://goo.gl/qDptXs
