@@ -23,16 +23,47 @@ SiPixelTemplateDBObjectRcd: SiPixelTemplateDBObject_0T_2015_v1_hltvalidation
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v1_mc_:         
 userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision conditions   `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_Run1_forDB.txt`  
 no track/vertices refit  
-→ wrong vtx smearing in input to the relval sample
+→ wrong vtx smearing in input to the relval sample  
+```
+   X0         = 0.060364      +/- 1.0213E-05 [cm]
+   Y0         = 0.100395      +/- 1.0185E-05 [cm]
+   Z0         = -1.651150     +/- 5.3810E-02 [cm]
+   BeamWidthX = 0.001389      +/- 2.0698E-05 [cm]
+   BeamWidthY = 0.001367      +/- 2.0698E-05 [cm]
+   sigmaZ0    = 5.058110      +/- 3.8049E-02 [cm]
+   dxdz       = 4.302440E-07  +/- 1.8579E-06 [rad]
+   dydz       = -2.619280E-06 +/- 1.8581E-06 [rad]
+```
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v2_mc_:  
 userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision cand 74X_mcRun2_startup_realisticBS_v1 conditions `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracks_forDB.txt`  
 with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1  
-→ wrong vtx smearing in input to the relval sample
+→ wrong vtx smearing in input to the relval sample  
+```
+    X0         = 0.060103      +/- 1.0262E-05 [cm]
+    Y0         = 0.099611      +/- 1.0234E-05 [cm]
+    Z0         = -1.678770     +/- 6.4071E-02 [cm]
+    BeamWidthX = 0.001451      +/- 2.6388E-05 [cm]
+    BeamWidthY = 0.001447      +/- 2.6388E-05 [cm]
+    sigmaZ0    = 5.051440      +/- 4.5305E-02 [cm]
+    dxdz       = -4.401290E-06 +/- 1.8668E-06 [rad]
+    dydz       = -5.125260E-06 +/- 1.8667E-06 [rad]
+```
+
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc_:  
 made by Marco  
-→ use `bs_weighted_average_only_last_two_fills_forDB.txt` and change vtx coordinate to what measured in data + correct pixel coordinate shift  (sigmaZ remains 4.2 )
+→ use `bs_weighted_average_only_last_two_fills_forDB.txt` and change vtx coordinate to what measured in data + correct pixel coordinate shift  (sigmaZ remains 4.2 )  
+```
+    X0         = 0.085345     +/- 3.6699E-07 [cm]
+    Y0         = 0.169726     +/- 3.5689E-07 [cm]
+    Z0         = -1.223323    +/- 7.6212E-04 [cm]
+    BeamWidthX = 0.004577     +/- 7.4181E-07 [cm]
+    BeamWidthY = 0.004495     +/- 7.4181E-07 [cm]
+    sigmaZ0    = 4.216622     +/- 5.3890E-04 [cm]
+    dxdz       = 1.131091E-04 +/- 7.7572E-08 [rad]
+    dydz       = 1.167880E-04 +/- 7.5458E-08 [rad]
+```
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v4_mc_:         
 userText: Beamspot as measured on RelValMinBias samples with fixed input Realistic50ns13TeVCollision conditions
@@ -41,17 +72,14 @@ with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1 + beamspot fro
 /afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db (same as BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc but with sigmaZ = 5.3 by hand)
 
 ```
-          X0     = 0.0853471 +/- 1.00551e-05 [cm]
-          Y0     = 0.169289 +/- 1.00342e-05 [cm]
-          Z0     = -1.16916 +/- 0.0637425 [cm]
-    Sigma Z0     = 5.05144 +/- 0.0453047 [cm]
-    dxdz         = -7.07512e-06 +/- 1.88282e-06 [radians]
-    dydz         = -5.07565e-06 +/- 1.88007e-06 [radians]
-    Beam Width X = 0.00147057 +/- 2.6746e-05 [cm]
-    Beam Width Y = 0.00146177 +/- 2.6746e-05 [cm]
-    Emittance X  = 0 [cm]
-    Emittance Y  = 0 [cm]
-    Beta star    = 0 [cm]
+    X0         = 0.0853471    +/- 1.00551e-05 [cm]
+    Y0         = 0.169289     +/- 1.00342e-05 [cm]
+    Z0         = -1.16916     +/- 0.0637425 [cm]
+    BeamWidthX = 0.00147057   +/- 2.6746e-05 [cm]
+    BeamWidthY = 0.00146177   +/- 2.6746e-05 [cm]
+    SigmaZ0    = 5.05144      +/- 0.0453047 [cm]
+    dxdz       = -7.07512e-06 +/- 1.88282e-06 [radians]
+    dydz       = -5.07565e-06 +/- 1.88007e-06 [radians]
 ```
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v5_mc_:        
