@@ -19,6 +19,16 @@ with track/vertices refit:
 TrackerAlignmentErrorRcd: TrackerAlignment_v12_offline  
 TrackerSurfaceDeformationRcd: TrackerSurfaceDeformations_v5_offline  
 SiPixelTemplateDBObjectRcd: SiPixelTemplateDBObject_0T_2015_v1_hltvalidation  
+```
+   X0         = 0.060060     +/- 3.6699E-07 [cm]
+   Y0         = 0.100070     +/- 3.5689E-07 [cm]
+   Z0         = -1.708000    +/- 7.6212E-04 [cm]
+   BeamWidthX = 0.004577     +/- 7.4181E-07 [cm]
+   BeamWidthY = 0.004495     +/- 7.4181E-07 [cm]
+   sigmaZ0    = 4.216622     +/- 5.3890E-04 [cm]
+   dxdz       = 1.131091E-04 +/- 7.7572E-08 [rad]
+   dydz       = 1.167880E-04 +/- 7.5458E-08 [rad]
+```
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v1_mc_:         
 userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision conditions   `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_Run1_forDB.txt`  
