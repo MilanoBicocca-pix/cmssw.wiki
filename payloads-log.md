@@ -4,7 +4,7 @@ all .txt. files are in
 
 ***
 
-* _BeamSpotObjects_0TdNdEtaCollision2015_v0_mc_:  
+* **_BeamSpotObjects_0TdNdEtaCollision2015_v0_mc_**:  
 userText: Beamspot as measured in data, run 247324, LS88-311, special dNdEta run, 0 Tesla  
 file: `bs_weighted_results_247324_onePerRun_onFitEvery10LS_forDB.txt`  
 no track/vertices refit
@@ -12,7 +12,7 @@ no track/vertices refit
 
 ***
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v0_mc_:       
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_v0_mc_**:       
 userText: Beamspot as measured in data, fill 3857-3858, 0 Tesla  
 file: `bs_weighted_average_only_last_two_fills_forDB.txt`  
 with track/vertices refit:  
@@ -30,7 +30,7 @@ SiPixelTemplateDBObjectRcd: SiPixelTemplateDBObject_0T_2015_v1_hltvalidation
    dydz       = 1.167880E-04 +/- 7.5458E-08 [rad]
 ```
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v1_mc_:         
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_v1_mc_**:         
 userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision conditions   `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_Run1_forDB.txt`  
 no track/vertices refit  
 → wrong vtx smearing in input to the relval sample  
@@ -45,7 +45,7 @@ no track/vertices refit
    dydz       = -2.619280E-06 +/- 1.8581E-06 [rad]
 ```
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v2_mc_:  
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_v2_mc_**:  
 userText: Beamspot as measured on RelValMinBias samples with input Realistic50ns13TeVCollision cand 74X_mcRun2_startup_realisticBS_v1 conditions `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracks_forDB.txt`  
 with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1  
 → wrong vtx smearing in input to the relval sample  
@@ -61,7 +61,7 @@ with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1
 ```
 
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc_:  
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc_**:  
 made by Marco  
 → use `bs_weighted_average_only_last_two_fills_forDB.txt` and change vtx coordinate to what measured in data + correct pixel coordinate shift  (sigmaZ remains 4.2 )  
 ```
@@ -75,7 +75,7 @@ made by Marco
     dydz       = 1.167880E-04 +/- 7.5458E-08 [rad]
 ```
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v4_mc_:         
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_v4_mc_**:         
 userText: Beamspot as measured on RelValMinBias samples with fixed input Realistic50ns13TeVCollision conditions
 `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracks_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`  
 with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1 + beamspot from 
@@ -92,16 +92,25 @@ with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1 + beamspot fro
     dydz       = -5.07565e-06 +/- 1.88007e-06 [radians]
 ```
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_v5_mc_:        
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_v5_mc_**:        
 userText: reco bs as measured on relval with startup scenario and realistic bs position
 `BeamFit_RelValMinBias_13_realisticBS_Run1_byRun_refitTracksWithMCRUN2_74_V8_BSCorrectmyinputBS_sigmaZ5p3_forDB_modifySigmaZByHand.txt`  
 with track/vertices refit using MCRUN2_74_V8 + beamspot from 
 /afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db 
-
+```
+   X0         = 0.0856086    +/- 1.00314e-05 [cm]
+   Y0         = 0.17007      +/- 1.00097e-05 [cm]
+   Z0         = -1.16224     +/- 0.0636152 [cm]
+   BeamWidthX = 0.00143753   +/- 2.66793e-05 [cm]
+   BeamWidthY = 0.00140719   +/- 2.66793e-05 [cm]
+   SigmaZ0    = 5.05144      +/- 0.0453047 [cm]
+   dxdz       = -3.25565e-06 +/- 1.87833e-06 [radians]
+   dydz       = -1.87337e-06 +/- 1.87561e-06 [radians]
+```
 
 ***
 
-* _BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic_v0_mc_  
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic_v0_mc_**  
 userText: reco bs as measured on relval with asymptotic scenario and realistic bs position  
 `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_8/src/RecoVertex/BeamSpotProducer/test/rerun_RelVal_NewBSAsym_asymptotic_realisticBS/BeamFit_RelValProdMinBias_13_NewBSAsym_asymptotic_realisticBS_Run1_forDB.txt`  
 obtained running on the sample  
