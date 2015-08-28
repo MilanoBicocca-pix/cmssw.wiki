@@ -40,6 +40,19 @@ userText: Beamspot as measured on RelValMinBias samples with fixed input Realist
 with track/vertices refit using 74X_mcRun2_startup_realisticBS_v1 + beamspot from 
 /afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_6_patch5/src/RecoVertex/BeamSpotProducer/test/rerun_RelValMinBias_realisticBS_BSCorrect/BeamSpotObjects_Realistic50ns_13TeVCollisions_v3plussigmaZ.db (same as BeamSpotObjects_Realistic50ns_13TeVCollisions_v3_mc but with sigmaZ = 5.3 by hand)
 
+```
+          X0     = 0.0853471 +/- 1.00551e-05 [cm]
+          Y0     = 0.169289 +/- 1.00342e-05 [cm]
+          Z0     = -1.16916 +/- 0.0637425 [cm]
+    Sigma Z0     = 5.05144 +/- 0.0453047 [cm]
+    dxdz         = -7.07512e-06 +/- 1.88282e-06 [radians]
+    dydz         = -5.07565e-06 +/- 1.88007e-06 [radians]
+    Beam Width X = 0.00147057 +/- 2.6746e-05 [cm]
+    Beam Width Y = 0.00146177 +/- 2.6746e-05 [cm]
+    Emittance X  = 0 [cm]
+    Emittance Y  = 0 [cm]
+    Beta star    = 0 [cm]
+```
 
 * _BeamSpotObjects_Realistic50ns_13TeVCollisions_v5_mc_:        
 userText: reco bs as measured on relval with startup scenario and realistic bs position
