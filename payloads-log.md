@@ -56,3 +56,14 @@ userText: reco bs as measured on relval with asymptotic scenario and realistic b
 obtained running on the sample  
 `/RelValProdMinBias_13_NewBSAsym/CMSSW_7_4_8-74X_mcRun2_asymptotic_realisticBS_forRelVal_v1-v1/GEN-SIM-RECO`
 without any refit
+
+```
+   X0         = 0.104823 +/- 9.0745E-06 [cm]
+   Y0         = 0.168665 +/- 9.0537E-06 [cm]
+   Z0         = -1.073390 +/- 5.2810E-02 [cm]
+   BeamWidthX = 0.001456 +/- 1.9967E-05 [cm]
+   BeamWidthY = 0.001412 +/- 1.9967E-05 [cm]
+   sigmaZ0    = 5.079360 +/- 3.7342E-02 [cm]
+   dxdz       = -4.208680E-06 +/- 1.6919E-06 [rad]
+   dydz       = -7.242290E-07 +/- 1.6895E-06 [rad]
+```
