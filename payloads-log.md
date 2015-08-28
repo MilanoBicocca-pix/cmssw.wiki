@@ -127,3 +127,24 @@ without any refit
    dxdz       = -4.208680E-06 +/- 1.6919E-06 [rad]
    dydz       = -7.242290E-07 +/- 1.6895E-06 [rad]
 ```
+
+
+***
+
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_Startup_v0_mc_**  
+userText: reco bs as measured on relval with startup scenario and realistic bs position  
+`/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_8/src/RecoVertex/BeamSpotProducer/test/rerun_RelVal_NewBSAsym_startup_realisticBS/BeamFit_RelValProdMinBias_13_NewBSAsym_startup_realisticBS_Run1_forDB.txt`  
+obtained running on the sample  
+`/RelValProdMinBias_13_NewBSStart/CMSSW_7_4_8-74X_mcRun2_startup_realisticBS_forRelVal_v1_fix1-v1/GEN-SIM-RECO`
+without any refit
+
+```
+   X0         = 0.104831     +/- 9.23071e-06 [cm]
+   Y0         = 0.168232     +/- 9.22225e-06 [cm]
+   Z0         = -0.905314    +/- 0.0697397 [cm]
+   BeamWidthX = 0.00138898   +/- 2.56696e-05 [cm]
+   BeamWidthY = 0.00141364   +/- 2.56696e-05 [cm]
+   SigmaZ0    = 4.98529      +/- 0.0493133 [cm]
+   dxdz       = -5.88323e-06 +/- 1.72657e-06 [radians]
+   dydz       = -5.56925e-06 +/- 1.72903e-06 [radians]
+```
