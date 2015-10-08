@@ -152,3 +152,18 @@ obtained running on the sample
    dxdz       = -5.88323e-06 +/- 1.72657e-06 [radians]
    dydz       = -5.56925e-06 +/- 1.72903e-06 [radians]
 ```
+
+
+
+
+
+***
+
+***
+
+***
+
+* append the reco beamspot as measured on Run2015ABCD using the latest alignment conditions as of October 6 to 
+**BeamSpotObjects_2009_LumiBased_SigmaZ_v28_offline**  
+all the infos and txt files are collected in  
+/afs/cern.ch/work/f/fiorendi/public/beamspot_payload_dropbox/Run2015ABCD
