@@ -27,3 +27,7 @@ Beamspot in Run2015B
 https://goo.gl/U1z2H1  
 and followup with also 2015A  
 https://goo.gl/qDptXs
+
+_@Alca, 12/10/2015_
+Beamspot re-reco with newest alignment conditions for Run2015ABCD
+https://goo.gl/pRDoAo
