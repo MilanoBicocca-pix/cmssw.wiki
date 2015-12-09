@@ -32,6 +32,6 @@ _@Alca, 12/10/2015_
 Beamspot re-reco with newest alignment conditions for Run2015ABCD  
 https://goo.gl/pFXw5x
 
-_@AlCa, 08/12/2015
+@AlCa, 08/12/2015
 Beamspot for EOY re-reco for Run2015BCD  
 https://goo.gl/Dt12VF 
