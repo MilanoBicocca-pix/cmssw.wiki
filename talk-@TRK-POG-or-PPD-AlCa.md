@@ -28,14 +28,14 @@ https://goo.gl/U1z2H1
 and followup with also 2015A  
 https://goo.gl/qDptXs
 
-_@Alca, 12/10/2015_
+_@Alca, 12/10/2015_  
 Beamspot re-reco with newest alignment conditions for Run2015ABCD  
 https://goo.gl/pFXw5x
 
-_@AlCa, 08/12/2015_
+_@AlCa, 08/12/2015_  
 Beamspot for EOY re-reco for Run2015BCD  
 https://goo.gl/Dt12VF 
 
-_@AlCa, 11/01/2016_
+_@AlCa, 11/01/2016_  
 Beamspot for EOY re-reco for 0T runs for Run2015ABCD  
 https://goo.gl/V21w0r
