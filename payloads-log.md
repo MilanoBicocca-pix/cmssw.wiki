@@ -167,3 +167,15 @@ obtained running on the sample
 **BeamSpotObjects_2009_LumiBased_SigmaZ_v28_offline**  
 all the infos and txt files are collected in  
 /afs/cern.ch/work/f/fiorendi/public/beamspot_payload_dropbox/Run2015ABCD
+
+
+* append the reco beamspot as measured on Run2015BCD using the latest alignment conditions as of December 2015 to 
+**BeamSpotObjects_2015_LumiBased_v0_offline**  
+tracker alignment as in 74X_dataRun2_Candidate_2015_11_18_10_38_33  
+all the infos and txt files are collected in    
+XXXX
+
+* new tag for reco beamspot as measured on Run2015ABCD using the latest alignment conditions as of December 2015 for 3.8T and new conditions for 0T runs (74X_dataRun2_EOY_Candidate_v0 with tracker alignment record overridden by  TrackerAlignment_v14_0T_offline)     
+**BeamSpotObjects_2015_LumiBased_v1_offline**  
+all the payloads are collected in    
+/afs/cern.ch/work/f/fiorendi/public/beamspot_EOY/2015ABCD_3p8T74X_dataRun2_Candidate_2015_11_18_10_38_33_0TTrackerAlignment_v14_0T_offline
