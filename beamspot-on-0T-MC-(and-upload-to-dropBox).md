@@ -1,18 +1,18 @@
 **Instructions to rerun the beamspot calculation on a given sample:**
 
 ```
-cmsrel CMSSW_7_4_6_patch5
-cd CMSSW_7_4_6_patch5/src
+cmsrel CMSSW_8_0_4
+cd CMSSW_8_0_4/src
 cmsenv
 git cms-addpkg RecoVertex/BeamSpotProducer
 git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
 git fetch mib
-git checkout -b CMSSW_7_4_X_master_dev
-git merge mib/CMSSW_7_4_X_master_dev
+git checkout -b CMSSW_8_0_X_master_dev
+git merge mib/CMSSW_8_0_X_master_dev
 cd RecoVertex/BeamSpotProducer/
 sc
 cd test
-cmsRun analyze_d0_phi_2015_cfg.py
+cmsRun analyze_d0_phi_2016_cfg.py
 ```
 
 Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
