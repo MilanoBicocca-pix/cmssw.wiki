@@ -7,3 +7,19 @@ no track/vertices refit
 
 
 ***
+
+* **_BeamSpotObjects_Realistic25ns_13TeV2016Collisions_v1_mc_**:  
+_beamspot as measured on 8_0_10_patch1 relval (CMSSW_8_0_10_patch1-TkAlMinBias-80X_mcRun2_asymptotic_RealisticBS_25ns_13TeV2016_v0_mc_realisticBS2016-v1)_  
+file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_10/src/RecoVertex/BeamSpotProducer/test/BSParameters_RelVal8_0_10_patch1-TkAlMinBias-80X_mcRun2_asymptotic_RealisticBS/result_BeamFit_Run1.txt`    
+no track/vertices refit  
+
+```
+  X0           = 0.0916459    +/- 2.13459e-05 [cm]    
+  Y0           = 0.169537     +/- 2.13226e-05 [cm]      
+  Z0           = 0.881893     +/- 0.0425112   [cm]    
+  Sigma Z0     = 3.62393      +/- 0.0300599   [cm]  
+  dxdz         = -5.96967e-06 +/- 5.64408e-06 [radians]  
+  dydz         = 4.71756e-06  +/- 5.65248e-06 [radians]  
+  Beam Width X = 0.00108337   +/- 2.90419e-05 [cm]  
+  Beam Width Y = 0.00103879   +/- 2.90419e-05 [cm]  
+```
