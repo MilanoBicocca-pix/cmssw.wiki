@@ -5,6 +5,16 @@ _Beamspot as measured in data, averaging over fills 4895 - 4935, correcting for 
 file: `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_7/src/RecoVertex/BeamSpotProducer/test/BSParameters_average4895_4935/BeamSpotParameters_Realistic25ns_13TeV2016Collisions_v0_mc.txt`  
 no track/vertices refit
 
+```
+  X0           = 0.09163     +/- 4.95751e-07  [cm]
+  Y0           = 0.16955     +/- 4.92332e-07  [cm]
+  Z0           = 0.9315      +/- 0.000411022  [cm]
+  Sigma Z0     = 3.65        +/- 0.000290636  [cm]
+  dxdz         = 0.00014579  +/- 1.34678e-07  [radians]
+  dydz         = 1.16113e-05 +/- 1.33873e-07  [radians]
+  Beam Width X = 0.00123934  +/- 5.06138e-07  [cm]
+  Beam Width Y = 0.00104985  +/- 5.06138e-07  [cm]
+```
 
 ***
 
