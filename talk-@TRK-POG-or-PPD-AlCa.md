@@ -44,4 +44,8 @@ _@Alca, 21/06/2016_
 Beamspot for June 20 ReReco for Run2016B  
 https://goo.gl/XqBfAE  
 
+_@WGM, 28/07/2016_  
+Approved plots for ICHEP: as June 20 ReReco for Run2016B  
+https://goo.gl/MmhxUK  
+
   
