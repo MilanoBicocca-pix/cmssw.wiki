@@ -33,3 +33,13 @@ no track/vertices refit
   Beam Width X = 0.00108337   +/- 2.90419e-05 [cm]  
   Beam Width Y = 0.00103879   +/- 2.90419e-05 [cm]  
 ```
+
+
+
+***
+
+***
+
+* **05/08/2016:** append the reco beamspot as measured on Run2016C and D using the latest alignment conditions 80X_dataRun2_Prompt_ICHEP16_Candidate_2016_07_25_07_52_51 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
+/afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJuly2016_CD/payload_2016C/  
+/afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJuly2016_CD/payload_2016D/  
