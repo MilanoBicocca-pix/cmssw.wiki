@@ -39,7 +39,10 @@ no track/vertices refit
 ***
 
 ***
+* **28/06/2016:** append the reco beamspot as measured on _Run2016B_ using the latest alignment conditions 80X_dataRun2_Prompt_v8_CustomTracker2016B_v1 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
+/afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJune2016/payload_PromptRecov1_v2    
 
-* **05/08/2016:** append the reco beamspot as measured on Run2016C and D using the latest alignment conditions 80X_dataRun2_Prompt_ICHEP16_Candidate_2016_07_25_07_52_51 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
+
+* **05/08/2016:** append the reco beamspot as measured on _Run2016C_ and _Run2016D_ using the latest alignment conditions 80X_dataRun2_Prompt_ICHEP16_Candidate_2016_07_25_07_52_51 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
 /afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJuly2016_CD/payload_2016C/  
 /afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJuly2016_CD/payload_2016D/  
