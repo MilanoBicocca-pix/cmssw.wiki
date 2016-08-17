@@ -34,10 +34,45 @@ no track/vertices refit
   Beam Width Y = 0.00103879   +/- 2.90419e-05 [cm]  
 ```
 
+***
 
+* **_BeamSpot_Realistic100ns13TeVCollisionBetaStar90m_v0_mc_**:  
+_average beamspot value measured on data taken with beta star = 90m and 700 bunches (Fills 4499-4511), correcting for pixel barycenter_  
+file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_15_patch1/src/RecoVertex/BeamSpotProducer/python/workflow/test/evalBSForFSQ/payload_700bunches/bs_weighted_results_from2592362to259431_forPayload.txt`      
+
+```
+  X0                  = 0.11000 +/- 8.7830E-06 [cm]
+  Y0                  = 0.30844 +/- 8.7161E-06 [cm]
+  Z0                  = 0.69690 +/- 4.2540E-03 [cm]
+  BeamWidthX          = 0.013387 +/- 9.3532E-06 [cm]
+  BeamWidthY          = 0.012804 +/- 9.3532E-06 [cm]
+  sigmaZ              = 4.929908 +/- 3.0080E-03 [cm]
+  dxdz                = 1.712437E-04 +/- 1.7482E-06 [rad]
+  dydz                = 4.964111E-05 +/- 1.7360E-06 [rad]
+```
+
+paired to PR from Marco, https://github.com/cms-sw/cmssw/pull/15450  
 
 ***
 
+* **_BeamSpot_Realistic100ns13TeVCollisionBetaStar90mLowBunches_v0_mc_**:  
+_average beamspot value measured on data taken with beta star = 90m and 700 bunches (Fills 4499-4511), correcting for pixel barycenter_  
+file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_15_patch1/src/RecoVertex/BeamSpotProducer/python/workflow/test/evalBSForFSQ/payload_Lowbunches/bs_weighted_results_from259152to259208_forPayload.txt`      
+
+```
+  X0                 = 0.10658   +/- 2.0144E-05 [cm]
+  Y0                 = 0.31204   +/- 1.9961E-05 [cm] 
+  Z0                 = 0.735506  +/- 1.2808E-02 [cm]
+  BeamWidthX         = 0.009990  +/- 2.1277E-05 [cm]
+  BeamWidthY         = 0.008480  +/- 2.1277E-05 [cm]
+  sigmaZ0            = 5.241305  +/- 9.0563E-03 [cm]
+  dxdz               = 1.733863E-04 +/- 3.7843E-06 [rad]
+  dydz               = 3.618937E-05 +/- 3.7468E-06 [rad]
+```
+
+paired to PR from Marco, https://github.com/cms-sw/cmssw/pull/15450  
+
+***
 ***
 * **28/06/2016:** append the reco beamspot as measured on _Run2016B_ using the latest alignment conditions 80X_dataRun2_Prompt_v8_CustomTracker2016B_v1 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
 /afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJune2016/payload_PromptRecov1_v2    
