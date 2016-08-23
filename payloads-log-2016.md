@@ -72,6 +72,27 @@ file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/CMSSW_7_4_15_patch1/src/R
 
 paired to PR from Marco, https://github.com/cms-sw/cmssw/pull/15450  
 
+
+
+***
+
+* **_BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic_v1_mc_**:  
+_beamspot as measured on RelValTTbar 80X_mcRun2_asymptotic_2016_TrancheIV_v0 in CMSSW_8_0_16 refitting tracks with pixel centroid as in TrackerAlignment_Asymptotic_Run2016_v1_mc_TPBCentred_  
+TrackerAlignment_Asymptotic_Run2016_v1_mc_TPBCentred from Marco sqlite /afs/cern.ch/user/m/musich/public/forBSteam/TrackerAlignment_Asymptotic_Run2016_v1_mc_TPBCentred.db  
+MC sample: /RelValTTbar_13/CMSSW_8_0_16-PU25ns_80X_mcRun2_asymptotic_2016_TrancheIV_v0_gs7120p2_Tranch4GT-v1/GEN-SIM-RECO  
+file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_14/src/RecoVertex/BeamSpotProducer/test/payloadMC_on80X_mcRun2_asymptotic_2016_TrancheIV_byRic/TrackerAlignment_Asymptotic_Run2016_v1_mc_TPBCentred_forPayload.txt`        
+
+```
+  X0            = 0.104794     +/- 7.90517e-06 [cm]
+  Y0            = 0.168646     +/- 7.8926e-06  [cm]
+  Z0            = -1.00377     +/- 0.0681283   [cm]
+  Sigma Z0      = 5.21037      +/- 0.0481739   [cm]
+  dxdz          = -2.37757e-06 +/- 1.479e-06   [radians]
+  dydz          = -5.82426e-06 +/- 1.47109e-06 [radians]
+  Beam width X  = 0.00150333   +/- 1.70814e-05 [cm]
+  Beam width Y  = 0.00151842   +/- 1.70814e-05 [cm]
+```
+
 ***
 ***
 * **28/06/2016:** append the reco beamspot as measured on _Run2016B_ using the latest alignment conditions 80X_dataRun2_Prompt_v8_CustomTracker2016B_v1 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
