@@ -102,3 +102,7 @@ file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_14/src/Rec
 * **05/08/2016:** append the reco beamspot as measured on _Run2016C_ and _Run2016D_ using the latest alignment conditions 80X_dataRun2_Prompt_ICHEP16_Candidate_2016_07_25_07_52_51 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
 /afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJuly2016_CD/payload_2016C/  
 /afs/cern.ch/work/f/fiorendi/public/beamspot_ReRecoJuly2016_CD/payload_2016D/  
+
+
+* **15/09/2016:** append the reco beamspot as measured on _Run2016Bv2_ and _Run2016CDEFG_ up to run 280364:821 using the latest alignment conditions 80X_dataRun2_Prompt_v11_customFor2016ReReco to **BeamSpotObjects_2016_LumiBased_v0_offline**   
+/afs/cern.ch/work/m/manzoni/public/september2016rereco  
