@@ -1,4 +1,4 @@
-1. Refit the BS using the new conditions  
+1. **Refit the BS using the new conditions**  
   * Get the latest release and the package producing the Beamspot
     ```
     cmsrel CMSSW_X_Y_Z
@@ -15,7 +15,7 @@
 
   * Prepare the crab cfg file (example [here](http://cern.ch/go/Zc9P)) and submit  
 
-2. Merge the LS results and create IoVs  
+2. **Merge the LS results and create IoVs**  
   * get the Beamspot tools package, as described on the github repo https://github.com/MilanoBicocca-pix/BeamspotTools   
    ```
    cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/python  
@@ -27,7 +27,7 @@
     * remember to configure if using or not the slopes for IoV splitting  
     * in view of the sqlite file production, it's better to produce an output .txt file for each IoV
 
-3. Produce the sqlite file containing all the payloads  
+3. **Produce the sqlite file containing all the payloads**  
   * once you have the BS per IoV, produce the sqlite file with the command
   ```
   cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
@@ -58,7 +58,9 @@
     >>> unpackLumiId(1177856126222878)
     (274241, 542)
     ```
-4. Upload the sqlite file to the database 
+
+
+4. **Upload the sqlite file to the database** 
   * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
   ```
   uploadConditions.py FILENAME.db
@@ -66,5 +68,6 @@
   and follow the procedure
     * it's probably better to avoid '@' in the .db filename
 
-5. Update the twiki:
+
+5. **Update the twiki:**
   https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2016   
