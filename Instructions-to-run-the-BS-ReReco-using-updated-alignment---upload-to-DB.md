@@ -16,6 +16,10 @@
   * Prepare the crab cfg file (example [here](http://cern.ch/go/Zc9P)) and submit  
 
 2. Merge the LS results and create IoVs  
+  * get the Beamspot tools package, as described on the github repo https://github.com/MilanoBicocca-pix/BeamspotTools 
+  
+
+
 3. Produce the sqlite file containing all the payloads  
 4. Upload the sqlite file to the database  
 5. Update the twiki   
