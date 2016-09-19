@@ -13,7 +13,7 @@
     * use the correct GT
     * consider to comment/uncomment [this line](https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py#L37) if running on RECO or ALCARECO
 
-  * Prepare the crab cfg file (example [here](http://cern.ch/go/Zc9P)) 
+  * Prepare the crab cfg file (example [here](http://cern.ch/go/Zc9P)) and submit  
 
 2. Merge the LS results and create IoVs  
 3. Produce the sqlite file containing all the payloads  
