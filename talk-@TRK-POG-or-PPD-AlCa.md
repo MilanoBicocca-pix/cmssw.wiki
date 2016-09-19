@@ -48,4 +48,6 @@ _@WGM, 28/07/2016_
 Approved plots for ICHEP: as June 20 ReReco for Run2016B  
 https://goo.gl/MmhxUK  
 
-  
+_@AlCa, 19/09/2016_
+Beamspot for September ReReco for 2016BCDEFG
+http://cern.ch/go/s8Jw  
