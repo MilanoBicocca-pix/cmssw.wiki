@@ -16,10 +16,24 @@
   * Prepare the crab cfg file (example [here](http://cern.ch/go/Zc9P)) and submit  
 
 2. Merge the LS results and create IoVs  
-  * get the Beamspot tools package, as described on the github repo https://github.com/MilanoBicocca-pix/BeamspotTools 
-  
-
+  * get the Beamspot tools package, as described on the github repo https://github.com/MilanoBicocca-pix/BeamspotTools   
+   ```
+   cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/python  
+   git clone git@github.com:MilanoBicocca-pix/BeamspotTools.git  
+   cd $CMSSW_BASE/src  
+   scram b -r -j8  
+   ```  
+  * using BeamspotTools/test/test_workflow_Run2016B.py merge the LS results 
+    * remember to configure if using or not the slopes for IoV splitting  
+    * in view of the sqlite file production, it's better to produce an output .txt file for each IoV
 
 3. Produce the sqlite file containing all the payloads  
+  * once you have the BS per IoV, produce the sqlite file with the command
+  ```
+  cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
+  python createPayload.py -I lumibase -t TAG_NAME -d YOUR_DIR_WITH_INPUT_FILES -O YOUR_OUTPUT_DIR   
+
+  ```
+
 4. Upload the sqlite file to the database  
 5. Update the twiki   
