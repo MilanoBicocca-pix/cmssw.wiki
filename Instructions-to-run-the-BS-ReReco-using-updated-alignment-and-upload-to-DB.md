@@ -34,6 +34,30 @@
   python createPayload.py -I lumibase -t TAG_NAME -d YOUR_DIR_WITH_INPUT_FILES -O YOUR_OUTPUT_DIR   
 
   ```
+  * the .db file will be created in the folder YOUR_OUTPUT_DIR/lastPayloads
+  * you can check if its content is the right one by doing
+  ```
+  sqlite3 FILENAME.db
+  select * from IOV;
+  ```
+    * this will printout something like  
+  ```
+  BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222638|dbf0b086851e0f61627a2fd88626e5c55243df97|2016-06-28 10:33:37.145655
+  BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222698|e1112ab4b2d069c1b501aa9680815867c8d11ccc|2016-06-28 10:33:45.993201
+  BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222758|d757f147cf5d2b9cadb09fca0bca414b296154b9|2016-06-28 10:33:53.612859
+  BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222818|cae819ef14952361f926b89e14c5556dd600d7ab|2016-06-28 10:34:00.845266
+  BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222878|58f8facd618b7a7c528db5a12ff0ddd071c6ea25|2016-06-28 10:34:08.343873
+  ```
+    * to convert to a readable run/lumi range, in python you can do 
+    ```
+    >>> def unpackLumiId(since):
+          kLowMask = 0XFFFFFFFF
+          run  = since >> 32
+          lumi = since & kLowMask
+          return run, lumi
 
+    >>> unpackLumiId(1177856126222878)
+    (274241, 542)
+    ```
 4. Upload the sqlite file to the database  
 5. Update the twiki   
