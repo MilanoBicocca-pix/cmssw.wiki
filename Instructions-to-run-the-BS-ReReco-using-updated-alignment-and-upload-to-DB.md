@@ -32,7 +32,6 @@
   ```
   cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
   python createPayload.py -I lumibase -t TAG_NAME -d YOUR_DIR_WITH_INPUT_FILES -O YOUR_OUTPUT_DIR   
-
   ```
   * the .db file will be created in the folder YOUR_OUTPUT_DIR/lastPayloads
   * you can check if its content is the right one by doing
@@ -47,7 +46,7 @@
   BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222758|d757f147cf5d2b9cadb09fca0bca414b296154b9|2016-06-28 10:33:53.612859
   BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222818|cae819ef14952361f926b89e14c5556dd600d7ab|2016-06-28 10:34:00.845266
   BeamSpotObjects_2015_LumiBased_v1_offline|1177856126222878|58f8facd618b7a7c528db5a12ff0ddd071c6ea25|2016-06-28 10:34:08.343873
-  ```
+  ```  
     * to convert to a readable run/lumi range, in python you can do 
     ```
     >>> def unpackLumiId(since):
@@ -59,5 +58,13 @@
     >>> unpackLumiId(1177856126222878)
     (274241, 542)
     ```
-4. Upload the sqlite file to the database  
-5. Update the twiki   
+4. Upload the sqlite file to the database 
+  * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
+  ```
+  uploadConditions.py FILENAME.db
+  ```
+  and follow the procedure
+    * it's probably better to avoid '@' in the .db filename
+
+5. Update the twiki:
+  https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2016   
