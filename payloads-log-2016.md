@@ -106,3 +106,4 @@ file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_14/src/Rec
 
 * **15/09/2016:** append the reco beamspot as measured on _Run2016Bv2_ and _Run2016CDEFG_ up to run 280364:821 using the latest alignment conditions 80X_dataRun2_Prompt_v11_customFor2016ReReco to **BeamSpotObjects_2016_LumiBased_v0_offline**   
 /afs/cern.ch/work/m/manzoni/public/september2016rereco  
+** updated on 20/09** : replacing IoVs from run 280364 (they were incomplete) and adding last three runs of 2016G (280383/4/5). Upload done by Giacomo G.
