@@ -64,7 +64,7 @@
 
 4. **Check the content of the sqlite file**  
   * to be plotted against what is produced from the .txt files  
-    * _machinery being prepared (will be ready before December)  _
+    * _machinery being prepared (will be ready before December)_
   
 5. **Upload the sqlite file to the database** 
   * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
