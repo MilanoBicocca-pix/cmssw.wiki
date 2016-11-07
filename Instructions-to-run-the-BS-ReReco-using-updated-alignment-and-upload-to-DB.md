@@ -25,7 +25,10 @@
    ```  
   * using BeamspotTools/test/test_workflow_Run2016B.py merge the LS results 
     * remember to configure if using or not the slopes for IoV splitting  
-    * in view of the sqlite file production, it's better to produce an output .txt file for each IoV
+    * in view of the sqlite file production, it's better to produce an output .txt file for each IoV  
+ 
+  * check the results agains the Prompt Reco
+    * _machinery being prepared (ready before December)_
 
 3. **Produce the sqlite file containing all the payloads**  
   * once you have the BS per IoV, produce the sqlite file with the command
@@ -59,8 +62,11 @@
     (274241, 542)
     ```
 
-
-4. **Upload the sqlite file to the database** 
+4. **Check the content of the sqlite file**  
+  * to be plotted against what is produced from the .txt files  
+    * _machinery being prepared (will be ready before December)  _
+  
+5. **Upload the sqlite file to the database** 
   * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
   ```
   uploadConditions.py FILENAME.db
@@ -69,5 +75,5 @@
     * it's probably better to avoid '@' in the .db filename
 
 
-5. **Update the twiki:**
+6. **Update the twiki:**
   https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2016   
