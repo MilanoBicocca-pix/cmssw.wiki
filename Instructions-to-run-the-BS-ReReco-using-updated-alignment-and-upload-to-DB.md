@@ -66,7 +66,7 @@
   * to be plotted against what is produced from the .txt files  
     * to obtain the BS values from a .db file, use the package CondTools/BeamSpot  
     * in the test folder, modify BeamSpotRcdRead_cfg.py to read your .db file  
-    * then use the script XXXX to plot the results
+    * go back to RecoVertex/BeamSpotProducer and use the script BeamspotTools/test/compareBS_fromTxt_fromDB.py to plot the results [for now it is in the tools2CompareDB branch]
   
 5. **Upload the sqlite file to the database** 
   * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
