@@ -27,7 +27,7 @@
     * remember to configure if using or not the slopes for IoV splitting  
     * in view of the sqlite file production, it's better to produce an output .txt file for each IoV  
  
-  * check the results agains the Prompt Reco
+  * check the results against the Prompt Reco
     * _machinery being prepared (ready before December)_
 
 3. **Produce the sqlite file containing all the payloads**  
