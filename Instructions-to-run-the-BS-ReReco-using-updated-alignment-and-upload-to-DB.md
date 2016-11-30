@@ -64,7 +64,7 @@
 
 4. **Check the content of the sqlite file**  
   * to be plotted against what is produced from the .txt files  
-    * to obtain the BS values from a .db file, use the package CondTools/BeamSpot  
+    * to obtain the BS values from a .db file, use the CMSSW package CondTools/BeamSpot  
     * in the test folder, modify BeamSpotRcdRead_cfg.py to read your .db file  
     * go back to RecoVertex/BeamSpotProducer and use the script BeamspotTools/test/compareBS_fromTxt_fromDB.py to plot the results [for now it is in the tools2CompareDB branch]
   
