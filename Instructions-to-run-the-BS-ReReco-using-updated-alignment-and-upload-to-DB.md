@@ -64,7 +64,9 @@
 
 4. **Check the content of the sqlite file**  
   * to be plotted against what is produced from the .txt files  
-    * _machinery being prepared (will be ready before December)_
+    * to obtain the BS values from a .db file, use the package CondTools/BeamSpot  
+    * in the test folder, modify BeamSpotRcdRead_cfg.py to read your .db file  
+    * then use the script XXXX to plot the results
   
 5. **Upload the sqlite file to the database** 
   * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
