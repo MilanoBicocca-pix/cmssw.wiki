@@ -28,7 +28,8 @@
     * in view of the sqlite file production, it's better to produce an output .txt file for each IoV  
  
   * check the results against the Prompt Reco
-    * _machinery being prepared (ready before December)_
+    * run the BS fitter (w/o refitting) on the same dataset as before and prepare the .txt files by LS
+    * use the script test/compareBS_prompt_reco.py [currently in branch tools2CompareDB] to compare the results  
 
 3. **Produce the sqlite file containing all the payloads**  
   * once you have the BS per IoV, produce the sqlite file with the command
