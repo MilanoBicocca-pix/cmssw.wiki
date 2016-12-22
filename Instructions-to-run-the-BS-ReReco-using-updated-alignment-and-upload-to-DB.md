@@ -24,7 +24,7 @@
    scram b -r -j8  
    ```  
   * using BeamspotTools/test/test_workflow_Run2016B.py merge the LS results 
-    * remember to configure if using or not the slopes for IoV splitting  
+    * remember to configure if using or not the slopes for IoV splitting ([here](https://github.com/MilanoBicocca-pix/BeamspotTools/blob/master/test/test_workflow_Run2016B.py#L42)) 
     * in view of the sqlite file production, it's better to produce an output .txt file for each IoV  
  
   * check the results against the Prompt Reco
