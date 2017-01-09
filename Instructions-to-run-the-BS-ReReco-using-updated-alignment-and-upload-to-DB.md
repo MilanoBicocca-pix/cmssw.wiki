@@ -69,7 +69,8 @@
     * in the test folder, modify BeamSpotRcdRead_cfg.py to read your .db file  
     * go back to RecoVertex/BeamSpotProducer and use the script BeamspotTools/test/compareBS_fromTxt_fromDB.py to plot the results [for now it is in the tools2CompareDB branch]
   
-5. **Upload the sqlite file to the database** **## ONLY ONCE YOU ARE SURE EVERYTHING IS CORRECT ##**  
+5. **Upload the sqlite file to the database**   
+   **## ONLY ONCE YOU ARE SUPER-SURE EVERYTHING IS CORRECT ##**  
   * usually it's better to interact with AlCA people before uploading the new .dbs
   * .db files should be appended to previously created tags (ask AlCa for the Tag name), and must be uploaded following the chronological order
   * to upload the file you've created, just follow the instructions on [this twiki](https://twiki.cern.ch/twiki/bin/view/CMS/DropBox) or just do 
