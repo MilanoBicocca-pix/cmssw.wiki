@@ -100,14 +100,14 @@ _beamspot as measured on RelVal
 file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_25/src/RecoVertex/BeamSpotProducer/test/BS_on80X_mcRun2_asymptotic_v20_forHgg_BSMeasurement/`        
 
 ```
-  X0           = 0.0916301 +/- 8.91726e-06   [cm]
-  Y0           = 0.169535 +/- 8.88845e-06    [cm]
-  Z0           = 0.88694 +/- 0.0507879       [cm]
-  Sigma Z0     = 3.5934 +/- 0.0359124        [cm]
+  X0           = 0.0916301   +/- 8.91726e-06 [cm]
+  Y0           = 0.169535    +/- 8.88845e-06 [cm]
+  Z0           = 0.88694     +/- 0.0507879   [cm]
+  Sigma Z0     = 3.5934      +/- 0.0359124   [cm]
   dxdz         = -6.3822e-07 +/- 2.37073e-06 [radians]
   dydz         = -9.4663e-07 +/- 2.3694e-06  [radians]
-  Beam width X = 0.00110251 +/- 2.48468e-05  [cm]
-  Beam width Y = 0.00106308 +/- 2.48468e-05  [cm]
+  Beam width X = 0.00110251  +/- 2.48468e-05 [cm]
+  Beam width Y = 0.00106308  +/- 2.48468e-05 [cm]
 ```
 ***
 ***
