@@ -92,7 +92,23 @@ file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_14/src/Rec
   Beam width X  = 0.00150333   +/- 1.70814e-05 [cm]
   Beam width Y  = 0.00151842   +/- 1.70814e-05 [cm]
 ```
+***
 
+* **_BeamSpotObjects_Realistic25ns_13TeV2016Collisions_3p5cmSigmaZ_mc_v0_**:  
+_beamspot as measured on RelVal  
+/RelValMinBias_13/CMSSW_8_0_25-80X_mcRun2_asymptotic_v20_forHgg_BSMeasurement_ExpertOnly-v1/GEN-SIM-RECO in CMSSW_8_0_25_   [done on 20/Jan/2017]
+file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_25/src/RecoVertex/BeamSpotProducer/test/BS_on80X_mcRun2_asymptotic_v20_forHgg_BSMeasurement/`        
+
+```
+  X0           = 0.0916301 +/- 8.91726e-06   [cm]
+  Y0           = 0.169535 +/- 8.88845e-06    [cm]
+  Z0           = 0.88694 +/- 0.0507879       [cm]
+  Sigma Z0     = 3.5934 +/- 0.0359124        [cm]
+  dxdz         = -6.3822e-07 +/- 2.37073e-06 [radians]
+  dydz         = -9.4663e-07 +/- 2.3694e-06  [radians]
+  Beam width X = 0.00110251 +/- 2.48468e-05  [cm]
+  Beam width Y = 0.00106308 +/- 2.48468e-05  [cm]
+```
 ***
 ***
 * **28/06/2016:** append the reco beamspot as measured on _Run2016B_ using the latest alignment conditions 80X_dataRun2_Prompt_v8_CustomTracker2016B_v1 to **BeamSpotObjects_2015_LumiBased_v1_offline**   
