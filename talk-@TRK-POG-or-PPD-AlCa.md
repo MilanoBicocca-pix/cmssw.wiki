@@ -55,3 +55,7 @@ https://goo.gl/MmhxUK
 _@AlCa, 19/09/2016_  
 Beamspot for September ReReco for 2016BCDEFG  
 http://cern.ch/go/s8Jw  
+
+_@AlCa, 16/01/2017_  
+Beamspot for Legacy 2016 reprocessing  
+http://cern.ch/go/F6Lg
