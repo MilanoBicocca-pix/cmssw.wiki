@@ -123,3 +123,8 @@ file:   `/afs/cern.ch/work/f/fiorendi/private/BeamSpot/2016/CMSSW_8_0_25/src/Rec
 * **15/09/2016:** append the reco beamspot as measured on _Run2016Bv2_ and _Run2016CDEFG_ up to run 280364:821 using the latest alignment conditions 80X_dataRun2_Prompt_v11_customFor2016ReReco to **BeamSpotObjects_2016_LumiBased_v0_offline**   
 /afs/cern.ch/work/m/manzoni/public/september2016rereco  
 **updated on 20/09**: replacing IoVs from run 280364 (they were incomplete) and adding last three runs of 2016G (280383/4/5). Upload done by Giacomo G.
+
+* **9/2/2017:** new Tag made by Giovanni F. including the BS measurement for Legacy reprocessing **BeamSpotObjects_2016legacy_LumiBased_v1_offline** on top of 80X_dataRun2_2016LegacyRepro_Candidate_v1.  
+The tag also contains (in addition to previous reprocessing) 2015 and 2016 VdM scans, reprocessed for LUM POG.
+All 2016 txt files are in /afs/cern.ch/work/f/fbrivio/public/BeamSpot/LegacyRepro2016/.
+Those for 2015 VdM are in /afs/cern.ch/work/f/fiorendi/public/BeamSpot_2015_VdM
