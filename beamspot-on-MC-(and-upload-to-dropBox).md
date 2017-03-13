@@ -1,6 +1,6 @@
 ### Table of Contents
-1. [Instructions to rerun the beamspot fit on a MC sample:](## par1)
-2. [Upload to the database](## par2)
+1. [Instructions to rerun the beamspot fit on a MC sample:](#par1)
+2. [Upload to the database](#par2)
 
 
 ## Instructions to rerun the beamspot fit on a MC sample:<a name="par1"></a>
@@ -41,7 +41,7 @@ You should change
 
 ## Upload to the database <a name="par2"></a>
 
-You are now with file named BeamFit_***.txt.
+You are now with file named BeamFit_*.txt.
 In order to create a .db file to be uploaded to DropBox, open this file and remove the first four lines (i.e. remove:
 ```
 Runnumber 1
