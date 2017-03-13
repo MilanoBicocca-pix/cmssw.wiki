@@ -59,3 +59,7 @@ http://cern.ch/go/s8Jw
 _@AlCa, 16/01/2017_  
 Beamspot for Legacy 2016 reprocessing  
 http://cern.ch/go/F6Lg
+
+_@LPC meeting, 06/02/2017_  
+Widths and reference frame  
+http://cern.ch/go/9tml
