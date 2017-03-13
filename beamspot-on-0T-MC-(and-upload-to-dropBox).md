@@ -63,7 +63,7 @@ EndTimeOfFit 1970.01.01 00:00:00 GMT 0
 LumiRange 1 - 90
 ```
 
-If you want to produce a .db file, open the python file write2DB_0T_MC.py and modify it choosing the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_4_from_official/RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py#L13)), the name of the input txt file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_4_from_official/RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py#L41)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_4_from_official/RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py#L29))
+If you want to produce a .db file, open the python file write2DB_0T_MC.py and modify it choosing the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)), the name of the input txt file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L41)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29))
 
 Now do 
 ```
