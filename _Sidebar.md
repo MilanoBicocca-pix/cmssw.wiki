@@ -1,1 +1,7 @@
-[beamspot on MC and upload to DropBox](https://github.com/MilanoBicocca-pix/cmssw/wiki/beamspot-on-MC-and-upload-to-DropBox)
+1. [Beamspot on MC and upload to DropBox](https://github.com/MilanoBicocca-pix/cmssw/wiki/beamspot-on-MC-and-upload-to-DropBox)
+2. [Instructions for ReReco](https://github.com/MilanoBicocca-pix/cmssw/wiki/Instructions-to-run-the-BS-ReReco-using-updated-alignment-and-upload-to-DB)
+3. [Payloads log 2017](https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2017)
+4. [Payloads log 2016](https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2016)
+5. [Payloads log 2015](https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log)
+6. [Talks](https://github.com/MilanoBicocca-pix/cmssw/wiki/talk-@TRK-POG-or-PPD-AlCa)
+7. [Useful link](https://github.com/MilanoBicocca-pix/cmssw/wiki/useful-links)
