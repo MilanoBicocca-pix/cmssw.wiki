@@ -1,4 +1,9 @@
-**Instructions to rerun the beamspot calculation on a given sample:**
+### Table of Contents
+1. [Instructions to rerun the beamspot calculation on a given sample:](## Instructions to rerun the beamspot calculation on a given sample)
+2. [Upload to the database](## Upload to the database)
+
+
+## Instructions to rerun the beamspot calculation on a given sample:
 
 ```
 cmsrel CMSSW_8_0_4
@@ -34,28 +39,10 @@ You should change
 
 ***
 
-***
+## Upload to the database
 
-*** 
-**The following is what have been done in June 2015 to run on 0T MC.**  
-
-How to reproduce results on the 0T MC:
-
-```
-cmsrel CMSSW_7_4_4
-cd CMSSW_7_4_4/src
-cmsenv
-git cms-addpkg RecoVertex/BeamSpotProducer
-git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
-git fetch mib
-git checkout mib/CMSSW_7_4_4_from_official RecoVertex/BeamSpotProducer/test/analyze_d0_phi_cfg_0TMC.py
-git checkout mib/CMSSW_7_4_4_from_official RecoVertex/BeamSpotProducer/test/write2DB_0T_MC.py
-cd RecoVertex/BeamSpotProducer/test/
-cmsRun analyze_d0_phi_cfg_0TMC.py
-```
-
-This will create a file named BeamFit_0T_RelVal_50ns.txt.
-Open this file and remove the first four lines (i.e. remove:
+You are now with file named BeamFit_***.txt.
+In order to create a .db file to be uploaded to DropBox, open this file and remove the first four lines (i.e. remove:
 ```
 Runnumber 1
 BeginTimeOfFit 1970.01.01 00:00:00 GMT 0
@@ -63,18 +50,18 @@ EndTimeOfFit 1970.01.01 00:00:00 GMT 0
 LumiRange 1 - 90
 ```
 
-If you want to produce a .db file, open the python file write2DB_0T_MC.py and modify it choosing the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)), the name of the input txt file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L41)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29))
+Open the python file write2DB.py and modify the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)), the name of the input txt file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L41)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29))
 
-Now do 
+Now run 
 ```
-cmsRun write2DB_0T_MC.py
+cmsRun write2DB.py
 ```
 
 You will have a .db file in your directory.
 To check if the stored values do agree with your previous txt file, you can run the script readDB.py modifying the input file and the tag accordingly.
 
 In order to upload the .db file to dropbox, follow the instructions on 
-https://twiki.cern.ch/twiki/bin/viewauth/CMS/DropBox
+https://twiki.cern.ch/twiki/bin/view/CMS/ConditionUploader#Usage
 
 The final .txt file should be something like
 ```
@@ -90,4 +77,6 @@ The final .txt file should be something like
     "since": null,
     "userText": "Beamspot as measured in data, run 247324, LS88-311, special dNdEta run, 0 Tesla"
 }
-```
+```  
+
+Finally, queue your tag to the chosen queue as explained [here](https://twiki.cern.ch/twiki/bin/view/CMS/UserTagsInTheGTProcedure#Current_procedure_during_Run_II)
