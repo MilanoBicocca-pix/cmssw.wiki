@@ -1,5 +1,5 @@
 * **BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic2017_v0_mc:**
-BeamSpot as measured on CMSSW_9_0_0_pre6 relval (RelValQCD_Pt_80_120_13/GEN-SIM-RECO/90X_upgrade2017_realistic_v15-v1)  
+BeamSpot as measured on CMSSW_9_0_0_pre6 relval (RelValQCD_Pt_80_120_13/GEN-SIM-RECO/90X_upgrade2017_realistic_v15-v1) produced with this parameters (<https://github.com/cms-sw/cmssw/blob/09c3fce6626f70fd04223e7dacebf0b485f73f54/IOMC/EventVertexGenerators/python/VtxSmearedParameters_cfi.py#L464>) 
 ```
     X0     = 0.104818 +/- 1.00084e-05 [cm]  
     Y0     = 0.168704 +/- 9.8185e-06 [cm]  
@@ -9,4 +9,7 @@ BeamSpot as measured on CMSSW_9_0_0_pre6 relval (RelValQCD_Pt_80_120_13/GEN-SIM-
     dydz         = 8.58207e-06 +/- 1.84378e-06 [radians]  
     Beam Width X = 0.00136315 +/- 1.27415e-05 [cm]  
     Beam Width Y = 0.00135998 +/- 1.27415e-05 [cm]  
-```
+```  
+changes in pre6:
+- the update of the pixel alignment due to the reduction of the silicon thickness in the forward region (both Ideal and Realistic scenarios)
+- change in the strip alignment (moving the realistic scenario to the z-expansion free á la Moriond'17)
