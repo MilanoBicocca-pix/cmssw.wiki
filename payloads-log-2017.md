@@ -1,5 +1,7 @@
 * **BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic2017_v0_mc:**
 BeamSpot as measured on CMSSW_9_0_0_pre6 relval (RelValQCD_Pt_80_120_13/GEN-SIM-RECO/90X_upgrade2017_realistic_v15-v1) produced with these parameters (<https://github.com/cms-sw/cmssw/blob/09c3fce6626f70fd04223e7dacebf0b485f73f54/IOMC/EventVertexGenerators/python/VtxSmearedParameters_cfi.py#L464>)  
+no track/vertices refit  
+
 ```
     X0     = 0.104818 +/- 1.00084e-05 [cm]  
     Y0     = 0.168704 +/- 9.8185e-06 [cm]  
