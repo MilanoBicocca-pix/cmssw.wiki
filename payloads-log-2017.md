@@ -1,4 +1,4 @@
-**BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic2017_v0_mc:**  
+* **BeamSpotObjects_Realistic50ns_13TeVCollisions_Asymptotic2017_v0_mc:**  
 BeamSpot as measured on CMSSW_9_0_0_pre6 relval (RelValQCD_Pt_80_120_13/GEN-SIM-RECO/90X_upgrade2017_realistic_v15-v1) produced with these parameters (<https://github.com/cms-sw/cmssw/blob/09c3fce6626f70fd04223e7dacebf0b485f73f54/IOMC/EventVertexGenerators/python/VtxSmearedParameters_cfi.py#L464>)  
 no track/vertices refit  
 
@@ -13,12 +13,13 @@ no track/vertices refit
     Beam Width Y = 0.00135998 +/- 1.27415e-05 [cm]  
 ```  
 changes in pre6:
-- the update of the pixel alignment due to the reduction of the silicon thickness in the forward region (both Ideal and Realistic scenarios)
-- change in the strip alignment (moving the realistic scenario to the z-expansion free á la Moriond'17)
+1. the update of the pixel alignment due to the reduction of the silicon thickness in the forward region (both Ideal and Realistic scenarios)
+2. change in the strip alignment (moving the realistic scenario to the z-expansion free á la Moriond'17)
 
 
+***
 
-**BeamSpotObjects_Realistic25ns_13TeVCollisions_Early2017_v0_mc:**  
+* **BeamSpotObjects_Realistic25ns_13TeVCollisions_Early2017_v0_mc:**  
 08/06/2017  
 BeamSpot as measured on last lumis of Run 295977, after LHC cogging.  
 See https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/fill5737/BS_plot_full_by_fill_run2017A_Z.png  
