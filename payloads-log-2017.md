@@ -35,3 +35,17 @@ In sync with https://github.com/cms-sw/cmssw/pull/19137/files.
     Beam Width X = 0.0008147   +/- 0.000142893 [cm]
     Beam Width Y = 0.0008147   +/- 0.000142893 [cm]
 ```
+
+* **BeamSpotObjects_Realistic25ns_13TeVCollisions_Early2017_v1_mc:**  
+13/06/2017  
+BeamSpot as measured on /RelValMinBias_13/CMSSW_9_2_2-TkAlMinBias-92X_upgrade2017_realistic_v1_withNewBSFromEarly2017Data_earlyBS2017-v1/ALCARECO
+
+```
+    X0           = -0.0247936   +/- 5.52947e-06 [cm]
+    Y0           = 0.0692861    +/- 5.56032e-06 [cm]
+    Z0           = 0.789895     +/- 0.00651763  [cm]
+    Sigma Z0     = 3.4978       +/- 0.00460867  [cm]
+    dxdz         = -1.28034e-06 +/- 1.54418e-06 [radians]
+    dydz         = 5.90377e-08  +/- 1.56975e-06 [radians]
+    Beam Width X = 0.000813024  +/- 5.50085e-06 [cm]
+    Beam Width Y = 0.000813346  +/- 5.50085e-06 [cm]
