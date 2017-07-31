@@ -49,3 +49,9 @@ BeamSpot as measured on /RelValMinBias_13/CMSSW_9_2_2-TkAlMinBias-92X_upgrade201
     dydz         = 5.90377e-08  +/- 1.56975e-06 [radians]
     Beam Width X = 0.000813024  +/- 5.50085e-06 [cm]
     Beam Width Y = 0.000813346  +/- 5.50085e-06 [cm]
+
+
+
+***
+LS by LS beam spot for VdM Scan in Fill 6016  
+Slides available [here](https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/VdM_Fill6013/beamspot_VdM_July2017.pdf)
