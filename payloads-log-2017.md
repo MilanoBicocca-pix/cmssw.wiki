@@ -61,4 +61,7 @@ LS by LS beam spot for VdM Scan in Fill 6016
 Slides available at https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/VdM_Fill6013/beamspot_VdM_July2017.pdf. 
 
 *** 
-LS by LS beam spot for November ReReco campaign (Run2017B to F, GT = 94X_dataRun2_Rereco17_forBSandGPR_v* *=1,2) uploaded by Arun as **BeamSpotObjects_LumiBased_v3_offline**
+LS by LS beam spot for November ReReco campaign (Run2017B to F, GT = 94X_dataRun2_Rereco17_forBSandGPR_v* *=1,2) uploaded by Arun as **BeamSpotObjects_LumiBased_v3_offline**  
+Slides at  
+https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco.pdf  
+https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco_2017F.pdf
