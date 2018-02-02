@@ -65,7 +65,7 @@ LS by LS beam spot for November ReReco campaign (Run2017B to F, GT = 94X_dataRun
 Slides at  
 https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco.pdf  
 https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco_2017F.pdf
-
+On Feb 2 2018, append also for 2017H
 ****
 IOV based beamspot for run 307073 (Run2017H, after ReReco), to be used for relvals.  
 **BeamSpotObjects_LumiBased_Run307073_forRelVal_v0**.  
