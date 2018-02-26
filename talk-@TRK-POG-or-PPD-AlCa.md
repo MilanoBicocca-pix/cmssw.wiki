@@ -67,3 +67,29 @@ http://cern.ch/go/sL8S
 _@LPC meeting, 06/02/2017_  
 Widths and reference frame  
 http://cern.ch/go/9tml
+
+_@AlCa, 08/05/2017_  
+Beam spot for 92x MC: 2017 scenario  
+http://cern.ch/go/Q9PJ
+
+_@AlCa, 04/09/2017_   
+Sign off of the beamspot measurement for Sept2017 ReReco (2017BC)  
+http://cern.ch/go/T8wx  
+
+_@AlCa, 27/09/2017_   
+Investigations about the transverse Widths  
+http://cern.ch/go/QDJ7  
+
+_@AlCa, 30/10/2017_   
+Beamspot measurements with v1 re-recoed JetHT PD  
+http://cern.ch/go/cT8F  
+
+_@AlCa, various_  
+Sign-off for Nov17 ReReco (ZeroBias)  
+2017B-E: http://cern.ch/go/BZ7Q  (slides circulated internally)   
+2017F:  http://cern.ch/go/6nTH  (slides circulated internally)    
+2017H: http://cern.ch/go/xB6x    
+  
+_@AlCa workshop, 31/01/2018_  
+Debriefing 2017, validation of HP BS vs legacy workflow  
+http://cern.ch/go/DS7M  
