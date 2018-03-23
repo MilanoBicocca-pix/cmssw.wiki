@@ -64,7 +64,7 @@ Slides available at https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/VdM_Fill
 LS by LS beam spot for November ReReco campaign (Run2017B to F, GT = 94X_dataRun2_Rereco17_forBSandGPR_v* *=1,2) uploaded by Arun as **BeamSpotObjects_LumiBased_v3_offline**  
 Slides at  
 https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco.pdf  
-https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco_2017F.pdf
+https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco_2017F.pdf  
 On Feb 2 2018, append also for 2017H
 ****
 IOV based beamspot for run 307073 (Run2017H, after ReReco), to be used for relvals.  
@@ -72,4 +72,5 @@ IOV based beamspot for run 307073 (Run2017H, after ReReco), to be used for relva
 A new tag containing all Run2017H will follow once all the dataset is available.  
 ****
 22/03/2018, **BeamSpotObjects_2017HOnly_LumiBased_v0_offline**  
-IOV based beamspot for Run2017H after better alignment conditions were provided. 
+IOV based beamspot for Run2017H after better alignment conditions were provided.   
+See slides [here](https://fiorendi.web.cern.ch/fiorendi/BeamSpot/2017/ReRecoNov/slides_beamspot_NovReReco_2017H_newGT.pdf)
