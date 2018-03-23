@@ -70,3 +70,6 @@ On Feb 2 2018, append also for 2017H
 IOV based beamspot for run 307073 (Run2017H, after ReReco), to be used for relvals.  
 **BeamSpotObjects_LumiBased_Run307073_forRelVal_v0**.  
 A new tag containing all Run2017H will follow once all the dataset is available.  
+****
+22/03/2018, **BeamSpotObjects_2017HOnly_LumiBased_v0_offline**  
+IOV based beamspot for Run2017H after better alignment conditions were provided. 
