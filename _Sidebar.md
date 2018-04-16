@@ -6,3 +6,4 @@
 6. [Payloads log 2015](https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log)
 7. [Talks](https://github.com/MilanoBicocca-pix/cmssw/wiki/talk-@TRK-POG-or-PPD-AlCa)
 8. [Useful links](https://github.com/MilanoBicocca-pix/cmssw/wiki/useful-links)
+9. [Beamspot & reconstruction](https://github.com/MilanoBicocca-pix/cmssw/wiki/Beamspot-computation-and-usage-in-the-event-reconstruction)
