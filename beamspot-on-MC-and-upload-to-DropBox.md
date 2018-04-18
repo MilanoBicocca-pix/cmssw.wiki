@@ -6,8 +6,8 @@
 ## Instructions to rerun the beamspot fit on a MC sample:<a name="par1"></a>
 
 ```
-cmsrel CMSSW_8_0_4
-cd CMSSW_8_0_4/src
+cmsrel CMSSW_X_X_X
+cd CMSSW_X_X_X/src
 cmsenv
 git cms-addpkg RecoVertex/BeamSpotProducer
 git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
@@ -20,7 +20,13 @@ cd test
 cmsRun analyze_d0_phi_2016_cfg.py
 ```
 
-Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).
+Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).  
+In order to fit the BS parameters using the whole statistics, set
+```
+process.d0_phi_analyzer.BSAnalyzerParameters.fitEveryNLumi   = -1  
+process.d0_phi_analyzer.BSAnalyzerParameters.resetEveryNLumi = 1
+```
+
   
 The location of input data can be found on [https://cmsweb.cern.ch/das/](https://cmsweb.cern.ch/das/).  
 (Input data format is something like  
@@ -30,12 +36,14 @@ The location of input data can be found on [https://cmsweb.cern.ch/das/](https:/
 NB. The .txt output file is not re-created every time you run the cfg, but the results are appended at the end of the file.
 If you run twice the same cfg, make sure not to have duplicate entries in the payload.txt.
 
-In order to produce the average beamspot parameters over the entire run, you can use the script RecoVertex/BeamSpotProducer/python/workflow/test/test_workflow.py.  
+(partially old:  
+If you have run the BS fit per each LS, and you want to to produce the average beamspot parameters over the entire run, you can use the script RecoVertex/BeamSpotProducer/python/workflow/test/test_workflow.py.  
 You should change
 * the run number ([here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_X_master_dev/RecoVertex/BeamSpotProducer/python/workflow/test/test_workflow.py#L11)): it is 1 in MC
 * the input .txt file ([here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_7_4_X_master_dev/RecoVertex/BeamSpotProducer/python/workflow/test/test_workflow.py#L14))
-* comment from line 39 to 57, since this is needed only for data
+* comment from line 39 to 57, since this is needed only for data  
 
+)
 
 ***
 
