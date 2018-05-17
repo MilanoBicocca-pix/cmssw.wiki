@@ -1,3 +1,5 @@
+**General idea:** create a new set of VtxSmearing parameters in [this file](https://github.com/cms-sw/cmssw/blob/CMSSW_10_2_X/IOMC/EventVertexGenerators/python/VtxSmearedParameters_cfi.py).
+
 **1.** have the (averaged over the period you’re interested in) BS x, y, z and sigma z handy  
 **2.** you also need the position of the BPIX barycentre  
 **3.** apply a translation of -BPIX to your BS, so that the centre of the reference frame coincides with the position of the BPIX barycentre. These are the x,y and z coordinates to be passed to the vtx smearing module  
