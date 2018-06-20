@@ -1,4 +1,4 @@
-**Online beamspot:**
+### Online beamspot:
 * before November 2017: DQM compute the BS starting from the RAW DQM stream, reconstructing tracks and vertices and performing the fit
     * input: Express Stream 
     * output: values passed to SCAL
@@ -9,7 +9,7 @@
 * more info [here](https://twiki.cern.ch/twiki/bin/view/CMS/OnlineBeamSpot)
 
 
-**Offline Beamspot:**
+### Offline Beamspot:
 * Express reconstruction: uses the online BS (taking it from the event). 
 in case the info isn't available, the last IOV of the express GT is used [1]. 
 Express cfg can be checked by doing [2]
@@ -52,3 +52,19 @@ process.offlineBeamSpot = cms.EDProducer("BeamSpotOnlineProducer",
    maxZ = cms.double(40),
    setSigmaZ = cms.double(-1),
 ```
+
+
+### further info from a mail from Gianluca:  
+
+1 - online beamspot computation starts from an hard-coded window  
+2 - HLT consumes the online beamspot computed in 1. In case of failure of the fit it falls back to the DB value (which comes from the PCL of a previous run)  
+3 - express: same as point 2  
+4 - prompt: uses the values computed by PCL  
+  
+The confusion is increased by the fact that the beam-spot object used by RECO is put in the event by a producer.   The name is:  
+a) onlineBeamSpot (for HLT)  
+b) offlineBeamSpot (for express)  
+c) offlineBeamSpot (for prompt)  
+
+Despite the naming (a) and (b) actually do the same thing (read from the RAW the beamspot computed online) while (c) actually reads from DB
+
