@@ -68,6 +68,10 @@ _@LPC meeting, 06/02/2017_
 Widths and reference frame  
 http://cern.ch/go/9tml
 
+_@Meeting CMS Italia, 03/05/2017_    
+Beam spot measurement [general]  
+http://cern.ch/go/v7wf  
+
 _@AlCa, 08/05/2017_  
 Beam spot for 92x MC: 2017 scenario  
 http://cern.ch/go/Q9PJ
