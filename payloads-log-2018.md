@@ -8,3 +8,8 @@ beamspot for 2018 early mc production, in sync with Realistic25ns13TeVEarly2018C
 **BeamSpotObjects_Realistic25ns_13TeVCollisions_Early2018_v1_mc**: 
 bs measured on 10_2_0_pre5 relvals for recoBS, errorscale = 0.83 (18/06/2018)
 
+
+***
+
+14/09/2018 append to **BeamSpotObjects_LumiBased_v4_offline** the beamspot by lumi for Summer18 ReReco.
+Measured with 102X_dataRun2_MuAl_SeptRereco_v1  
