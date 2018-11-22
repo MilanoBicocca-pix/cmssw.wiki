@@ -51,6 +51,7 @@ process.offlineBeamSpot = cms.EDProducer("BeamSpotOnlineProducer",
    maxRadius = cms.double(2),
    maxZ = cms.double(40),
    setSigmaZ = cms.double(-1),
+   src = cms.InputTag("scalersRawToDigi")
 ```
 
 
