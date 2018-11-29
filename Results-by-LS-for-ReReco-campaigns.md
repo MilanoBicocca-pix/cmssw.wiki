@@ -1,0 +1,9 @@
+Early2018 (September 2018)
+
+```/eos/cms/store/group/phys_tracking/beamspot/13TeV/2018/StreamExpressAlignment/crab_BS_SeptReReco_ExpressAlignment_2018A_fix
+/eos/cms/store/group/phys_tracking/beamspot/13TeV/2018/StreamExpressAlignment/crab_BS_SeptReReco_ExpressAlignment_2018A_315322
+/eos/cms/store/group/phys_tracking/beamspot/13TeV/2018/StreamExpressAlignment/crab_BS_SeptReReco_ExpressAlignment_2018A_315357
+/eos/cms/store/group/phys_tracking/beamspot/13TeV/2018/StreamExpressAlignment/crab_BS_SeptReReco_ExpressAlignment_2018B_fix
+/eos/cms/store/group/phys_tracking/beamspot/13TeV/2018/StreamExpressAlignment/crab_BS_SeptReReco_ExpressAlignment_2018B_Specials
+/eos/cms/store/group/phys_tracking/beamspot/13TeV/2018/StreamExpressAlignment/crab_BS_SeptReReco_ExpressAlignment_2018C_fix
+```
