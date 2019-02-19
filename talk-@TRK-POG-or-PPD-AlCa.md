@@ -97,3 +97,13 @@ Sign-off for Nov17 ReReco (ZeroBias)
 _@AlCa workshop, 31/01/2018_  
 Debriefing 2017, validation of HP BS vs legacy workflow  
 http://cern.ch/go/DS7M  
+
+_@AlCa workshop, 12/02/2019_  
+Plans for LS2 
+https://goo.gl/GaAhhG
+
+_@TRK workshop, 19/02/2019_  
+Plans for LS2 (again) 
+https://goo.gl/5VBokB
+  
+
