@@ -98,12 +98,16 @@ _@AlCa workshop, 31/01/2018_
 Debriefing 2017, validation of HP BS vs legacy workflow  
 http://cern.ch/go/DS7M  
 
+
+_@AlCa DB meeting, 17/09/2018_  
+BS for Early2018 (Sept) ReReco   
+https://goo.gl/cFx8um  
+
 _@AlCa workshop, 12/02/2019_  
-Plans for LS2 
+Plans for LS2   
 https://goo.gl/GaAhhG
 
 _@TRK workshop, 19/02/2019_  
-Plans for LS2 (again) 
+Plans for LS2 (again)   
 https://goo.gl/5VBokB
   
-
