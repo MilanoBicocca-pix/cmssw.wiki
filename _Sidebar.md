@@ -1,7 +1,5 @@
 1. [Instructions for ReReco](https://github.com/MilanoBicocca-pix/cmssw/wiki/Instructions-to-run-the-BS-ReReco-using-updated-alignment-and-upload-to-DB)
-2. [BS parameters for MC production & upload to CondDB
-EditNew Page
-](https://github.com/MilanoBicocca-pix/cmssw/wiki/BS-parameters-for-MC-production-&-upload-to-CondDB)
+2. [BS parameters for MC production & upload to CondDB](https://github.com/MilanoBicocca-pix/cmssw/wiki/BS-parameters-for-MC-production-&-upload-to-CondDB)
 3. [Payloads log 2019](https://github.com/MilanoBicocca-pix/cmssw/wiki/Payloads-log-2019)
 4. [Payloads log 2018](https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2018)
 5. [Payloads log 2017](https://github.com/MilanoBicocca-pix/cmssw/wiki/payloads-log-2017)
