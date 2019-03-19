@@ -14,12 +14,13 @@ Step 5 is exactly the same as step 3, starting from the new .txt file.
 ***
 
 ### Step2: VtxSmearing parameters <a name="par1"></a>
-**1.** have the (averaged over the period you’re interested in) BS x, y, z and sigma z handy  
-**2.** you also need the position of the BPIX barycentre  
-**3.** apply a translation of -BPIX to your BS, so that the centre of the reference frame coincides with the position of the BPIX barycentre. These are the x,y and z coordinates to be passed to the vtx smearing module  
-**4.** now onto beta* and emittance: beta* you take from the LHC beam parameters during the relevant run whereas the emittance can be computed from https://lpc.web.cern.ch/lumi2.html, using sigma_x, sigma_y and beta star  
-  **4.1** in the emittance formula you’ll have to choose between sigma_x and _y, and you’ll probably see the two differ slightly. In pp runs this is due to a small tilt wrt the beam z direction and the sigma with the lowest value is the one closest to the actual beam transverse width  
-  **4.2** the machinery takes in the non-normalised transverse emittance in cm, you’ll need to plug in a 10^2 factor to the number you get from the calculator
+**1.** start from the (averaged over the period you’re interested in) BS x, y, z and sigma z handy;  
+**2.** you also need the position of the BPIX barycentre;  
+**3.** apply a translation of -BPIX to your BS, so that the centre of the reference frame coincides with the position of the BPIX barycentre. These are the x,y and z coordinates to be passed to the vtx smearing module.  
+**4.** beta*: you take from the LHC beam parameters during the relevant run.   
+**5.** emittance: can be computed from https://lpc.web.cern.ch/lumi2.html, using sigma_x, sigma_y and beta star. Basically you have to change the "Normalised transverse emittance" value until you get "Transverse beam spot" equal to the sigma_x or sigma_y value you need.  
+  * 5.1 in the emittance formula you’ll have to choose between sigma_x and _y, and you’ll probably see the two differ slightly in data. In pp runs this is due to a small tilt wrt the beam z direction and the sigma with the lowest value is the one closest to the actual beam transverse width.   
+ * 5.2 the machinery takes in the non-normalised transverse emittance in cm, you’ll need to plug in a 10^2 factor to the number you get from the calculator
 
 ### Step3: Prepare the payload<a name="par2"></a>
 **1.** Prepare a .txt file in the usual BS format with the parameters corresponding to those of the new set of VtxSmearing parameters.  
