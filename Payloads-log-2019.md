@@ -35,3 +35,11 @@ same as above, but with run-based conditions
     Beam Width X = 0.000812117 +/- 1.27236e-05 [cm]
     Beam Width Y = 0.000817059 +/- 1.27236e-05 [cm]
 ```
+
+***
+
+**BeamSpotObjects_Realistic25ns_13TeVCollisions_FlatOpticsHighSigmaZ_v0_mc:** 
+beamspot for Run3 MC studies, Flat Optics, High SigmaZ: sigmaZ = 5.3 cm, sigmaX = 15 micon, sigmaY = 13 micron. In sync with Run3FlatOpticsGaussVtxSigmaZ5p3cmSmearingParameters
+
+**BeamSpotObjects_Realistic25ns_13TeVCollisions_FlatOpticsLowSigmaZ_v0_mc:**
+beamspot for Run3 MC studies, Flat Optics, Low SigmaZ: sigmaZ = 4.2 cm, sigmaX = 11.8 micron, sigmaY = 5.5 micron. In sync with Run3FlatOpticsGaussVtxSigmaZ4p2cmSmearingParameters
