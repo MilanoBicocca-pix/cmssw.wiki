@@ -13,7 +13,7 @@
     * use the correct GT
     * consider to comment/uncomment [this line](https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py#L37) if running on RECO or ALCARECO
 
-  * Prepare the crab cfg file (example [here](http://cern.ch/go/Zc9P)) and submit  
+  * Prepare the crab cfg file (example [here](https://gist.github.com/dzuolo/db312bb00e5d7342cebd95528f70a9d4)) and submit  
 
 2. **Merge the LS results and create IoVs**  
   * get the Beamspot tools package, as described on the github repo https://github.com/MilanoBicocca-pix/BeamspotTools   
