@@ -29,7 +29,7 @@
  
   * check the results against the Prompt Reco
     * run the BS fitter (w/o refitting) on the same dataset as before and prepare the .txt files by LS
-    * use the script test/compareBS_prompt_reco.py [currently in branch tools2CompareDB] to compare the results (input BS values to the script should be **by LS**)  
+    * use the script test/compareBS_prompt_reco.py to compare the results (input BS values to the script should be **by LS**)  
 
 3. **Produce the sqlite file containing all the payloads**  
   * once you have the BS per IoV, produce the sqlite file with the command
