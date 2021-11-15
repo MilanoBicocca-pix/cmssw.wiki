@@ -11,7 +11,12 @@
 
   * Modify the cfg file [BeamFit_LumiBased_NewAlignWorkflow.py](https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py)
     * use the correct GT
-    * Pay special attention to the tracks and vertices collection you want to use. If REFIT OF VERTICES IS NOT REQUIRED ALCARECO data-tier can be used (ALCARECOTkAlMinBias tracks and offlinePrimaryVertices PVs). If REFIT OF VERTICES IS REQUIRED you should check with tracking experts. For the 2021 beam test we were informed that at the injection energy (900 GeV) the ALCARECO selection are quite inefficient so we used a data-tier containing generalTracks (FEVT, AOD). Useful information from Marco on TrackRefitter: 1) ClusterPositionEstimation (CPE) is re-run for each cluster associated to the track 2) track status and covariance matrix are recomputed for each layer (this is where new alignments come into play)
+    * Pay special attention to the tracks and vertices collection you want to use. 
+         * If REFIT OF VERTICES IS NOT REQUIRED ALCARECO data-tier can be used (ALCARECOTkAlMinBias tracks and offlinePrimaryVertices PVs). 
+         * If REFIT OF VERTICES IS REQUIRED you should check with tracking experts. 
+         * After the 2021 beam test data taking we were informed that at the injection energy (900 GeV) the ALCARECO tracks selections are quite inefficient so we used a data-tier containing generalTracks (FEVT, AOD). 
+         * Useful information from Marco on TrackRefitter: 1) ClusterPositionEstimation (CPE) is re-run for each cluster associated to the track 2) track status and covariance matrix are recomputed for each layer (this is where new alignments come into play)
+
   * Prepare the crab cfg file (example [here](https://gist.github.com/dzuolo/db312bb00e5d7342cebd95528f70a9d4)) and submit  
 
 2. **Merge the LS results and create IoVs**  
