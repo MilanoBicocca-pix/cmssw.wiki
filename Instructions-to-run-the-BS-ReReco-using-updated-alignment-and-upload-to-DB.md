@@ -11,7 +11,7 @@
 
   * Modify the cfg file [BeamFit_LumiBased_NewAlignWorkflow.py](https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py)
     * use the correct GT
-    * consider to comment/uncomment [this line](https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/RecoVertex/BeamSpotProducer/test/BeamFit_LumiBased_NewAlignWorkflow.py#L37) if running on RECO or ALCARECO
+    * Pay special attention to the tracks and vertices collection you want to use. If REFIT OF VERTICES IS NOT REQUIRED ALCARECO data-tier can be used (ALCARECOTkAlMinBias tracks and offlinePrimaryVertices PVs). If REFIT OF VERTICES IS REQUIRED you should use a data-tier containing generalTracks (FEVT, AOD)
 
   * Prepare the crab cfg file (example [here](https://gist.github.com/dzuolo/db312bb00e5d7342cebd95528f70a9d4)) and submit  
 
