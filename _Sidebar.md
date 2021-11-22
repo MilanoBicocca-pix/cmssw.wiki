@@ -9,4 +9,4 @@
 9. [Talks](https://github.com/MilanoBicocca-pix/cmssw/wiki/talk-@TRK-POG-or-PPD-AlCa)
 10. [Useful links](https://github.com/MilanoBicocca-pix/cmssw/wiki/useful-links)
 11. [Beamspot & reconstruction](https://github.com/MilanoBicocca-pix/cmssw/wiki/Beamspot-computation-and-usage-in-the-event-reconstruction)
-12. [Notes for BS fit on VdM scans] (https://github.com/MilanoBicocca-pix/cmssw/wiki/Notes-for-BS-fit-on-VdM-scans)
+12. [Notes for BS fit on VdM scans](https://github.com/MilanoBicocca-pix/cmssw/wiki/Notes-for-BS-fit-on-VdM-scans)
