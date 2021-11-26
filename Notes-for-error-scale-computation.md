@@ -1,4 +1,4 @@
-To compute the error scale follow the recipe by Francesco at https://indico.cern.ch/event/1009844/
+To compute the error scale follow the recipe by Francesco at https://indico.cern.ch/event/1009844/contributions/4237849/attachments/2193067/3710604/beamspot_23022021_MIBmeeting.pdf
 
 ### Updates to be merged
 
