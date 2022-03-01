@@ -33,11 +33,11 @@ EndTimeOfFit 1970.01.01 00:00:00 GMT 0
 LumiRange 1 - 90
 ```
 
-Open the python file write2DB.py and modify the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)), the name of the input txt file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L41)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29))
+Open the python file write2DB.py and modify the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29)). The name of input txt file will be passed via command line.
 
 Now run 
 ```
-cmsRun write2DB.py
+cmsRun write2DB.py inputFile=BeamFit_*.txt
 ```
 
 You will have a .db file in your directory.
