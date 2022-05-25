@@ -32,4 +32,4 @@ LHC_ring_floating (from 2011 to today).
 
 Eventually compare offline with PCL and DQM. 
 
-- Check PCL output
+- Check if Prompt GT is updated by PCL. 
