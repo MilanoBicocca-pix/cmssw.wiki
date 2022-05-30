@@ -16,6 +16,7 @@ BeamFitResultsOld.txt
 BeamFitResultsOld_TkStatus.txt
 BeamFitResultsForDIP.txt
 ```
+- use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsReader_cfg.py
 
 PCL fits:
 
@@ -23,3 +24,5 @@ PCL fits:
 ssh lxplus@[USERNAME].cern.ch
 ls /eos/cms/store/unmerged/tier0_harvest/2022/HPBSFit_Run*.txt
 ```
+
+- use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotRcdRead_cfg.py
