@@ -16,7 +16,11 @@ BeamFitResultsOld.txt
 BeamFitResultsOld_TkStatus.txt
 BeamFitResultsForDIP.txt
 ```
-- use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsReader_cfg.py
+- use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsReader_cfg.py.  
+```
+- cmsRun BeamSpotOnlineRecordsWriter_cfg.py inputTag=BeamSpotOnlineLegacy inputRecord=BeamSpotOnlineLegacyObjectsRcd startRun=352322 startLumi=1.  
+- cmsRun BeamSpotOnlineRecordsWriter_cfg.py inputTag=BeamSpotOnlineHLT inputRecord=BeamSpotOnlineHLTObjectsRcd startRun=352322 startLumi=1.  
+```
 
 PCL fits:
 
@@ -26,3 +30,5 @@ ls /eos/cms/store/unmerged/tier0_harvest/2022/HPBSFit_Run*.txt
 ```
 
 - use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotRcdRead_cfg.py
+- record: BeamSpotObjectsRcd
+- tags: BeamSpotObjects_PCL_byLumi_v0_prompt (HP_byLumi) and BeamSpotObjects_LegacyPCL_byLumi_v0_prompt (Legacy_byLumi)
