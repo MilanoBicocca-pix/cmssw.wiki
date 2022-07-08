@@ -17,3 +17,11 @@ dydz         = 1.45574e-05 +/- 1.57875e-05 [radians]
 Beam Width X = 0.014199 +/- 0.000111261 [cm]
 Beam Width Y = 0.0144744 +/- 0.000111261 [cm]
 ```
+
+***
+
+# Run 3 MC production 2022 at 13.6 TeV
+## Vertex smearing
+- **BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2022_v0_mc** ([CondDB link](https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2022_v0_mc) - [PayloadInspector](https://cern.ch/go/XlF8))
+  - beamspot for 2022 Run3 MC at 13.6 TeV, in sync with _Realistic25ns13p6TeVEarly2022Collision_ (introduced in [PR#38616](https://github.com/cms-sw/cmssw/pull/38616))
+
