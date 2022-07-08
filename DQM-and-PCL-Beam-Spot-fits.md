@@ -18,8 +18,8 @@ BeamFitResultsForDIP.txt
 ```
 - use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsReader_cfg.py.  
 ```
-- cmsRun BeamSpotOnlineRecordsWriter_cfg.py inputTag=BeamSpotOnlineLegacy inputRecord=BeamSpotOnlineLegacyObjectsRcd startRun=352322 startLumi=1.  
-- cmsRun BeamSpotOnlineRecordsWriter_cfg.py inputTag=BeamSpotOnlineHLT inputRecord=BeamSpotOnlineHLTObjectsRcd startRun=352322 startLumi=1.  
+- cmsRun BeamSpotOnlineRecordsReader_cfg.py inputTag=BeamSpotOnlineLegacy inputRecord=BeamSpotOnlineLegacyObjectsRcd startRun=352322 startLumi=1.  
+- cmsRun BeamSpotOnlineRecordsReader_cfg.py inputTag=BeamSpotOnlineHLT inputRecord=BeamSpotOnlineHLTObjectsRcd startRun=352322 startLumi=1.  
 ```
 
 PCL fits:
