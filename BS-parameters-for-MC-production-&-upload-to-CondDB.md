@@ -23,7 +23,7 @@ Step 5 is exactly the same as step 3, starting from the new .txt file.
  * 5.2 the machinery takes in the non-normalised transverse emittance in cm, you’ll need to plug in a 10^2 factor to the number you get from the calculator
 
 ### Step3: Prepare the payload<a name="par2"></a>
-**1.** Prepare a .txt file in the usual BS format with the parameters corresponding to those of the new set of VtxSmearing parameters (i.e. the positions should be compatible with the ones added in the new VtxSmearing parameters).
+**1.** Prepare a .txt file in the usual BS format with the parameters corresponding to those of the new set of VtxSmearing parameters (i.e. the positions should be compatible with the ones added in the new VtxSmearing parameters).<br>
 **2.** You are now with file named, e.g., BeamFit_*.txt.
 In order to create a .db file to be uploaded to DropBox, open this file and remove the first four lines (i.e. remove:
 ```
@@ -33,20 +33,18 @@ EndTimeOfFit 1970.01.01 00:00:00 GMT 0
 LumiRange 1 - 90
 ```
 
-Open the python file write2DB.py and modify the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29)). The name of input txt file will be passed via command line.
+**3.** Open the python file write2DB.py and modify the name of the output file ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L13)) and the creation tag ([modify here](https://github.com/MilanoBicocca-pix/cmssw/blob/CMSSW_8_0_X/RecoVertex/BeamSpotProducer/test/write2DB.py#L29)). The name of input txt file will be passed via command line.
 
-Now run 
+**4.** Now run 
 ```
 cmsRun write2DB.py inputFile=BeamFit_*.txt
 ```
-
 You will have a .db file in your directory.
 To check if the stored values do agree with your previous txt file, you can run the script readDB.py modifying the input file and the tag accordingly.
 
-In order to upload the .db file to dropbox, follow the instructions on 
+**5.** In order to upload the .db file to dropbox, follow the instructions on 
 https://twiki.cern.ch/twiki/bin/view/CMS/ConditionUploader#Usage
-
-The final .txt file should be something like
+The final .txt file for the upload to dropbox should be something like
 ```
 {
     "destinationDatabase": "oracle://cms_orcon_prod/CMS_COND_31X_BEAMSPOT",
@@ -62,7 +60,7 @@ The final .txt file should be something like
 }
 ```  
 
-Finally, queue your tag to the chosen queue as explained [here](https://twiki.cern.ch/twiki/bin/view/CMS/UserTagsInTheGTProcedure#Current_procedure_during_Run_II)
+**6.** Finally, queue your tag to the chosen queue as explained [here](https://twiki.cern.ch/twiki/bin/view/CMS/UserTagsInTheGTProcedure#Current_procedure_during_Run_II)
 
 
 ### Step4: Run the beamspot fit on a MC sample:<a name="par3"></a>
