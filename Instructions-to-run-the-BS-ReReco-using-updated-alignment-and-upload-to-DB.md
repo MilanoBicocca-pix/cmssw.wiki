@@ -5,7 +5,7 @@
     cd CMSSW_X_Y_Z/src
     cmsenv
     git cms-addpkg RecoVertex/BeamSpotProducer
-    sc
+    scram b -j 8
     cd RecoVertex/BeamSpotProducer/test
     ```    
 
