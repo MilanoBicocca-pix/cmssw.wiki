@@ -70,14 +70,9 @@ cmsrel CMSSW_X_X_X
 cd CMSSW_X_X_X/src
 cmsenv
 git cms-addpkg RecoVertex/BeamSpotProducer
-git remote add mib git@github.com:MilanoBicocca-pix/cmssw.git
-git fetch mib
-git checkout -b CMSSW_8_0_X_master_dev
-git merge mib/CMSSW_8_0_X_master_dev
-cd RecoVertex/BeamSpotProducer/
-sc
-cd test
-cmsRun analyze_d0_phi_2016_cfg.py
+scram b -j 8
+cd RecoVertex/BeamSpotProducer/test
+cmsRun BeamFit_LumiBased_NewAlignWorkflow.py
 ```
 
 Before running cmsRun, make sure you properly modified the input files and parameters (saveNtuples, ...).  
