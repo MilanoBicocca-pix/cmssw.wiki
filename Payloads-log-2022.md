@@ -35,6 +35,8 @@ BeamSpot as measured on CMSSW_12_4_2 relval (`/RelValMinBias_14TeV/CMSSW_12_4_2-
 
 - **BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2022_v3_mc** ([CondDB link](https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2022_v3_mc) - [PayloadInspector](https://cern.ch/go/m9hB)) <br>
 BeamSpot as measured on CMSSW_12_4_5 relval (`/RelValMinBias_14TeV/CMSSW_12_4_5-TkAlMinBias-124X_mcRun3_2022_realistic_withNewBSFromEarly2022Data_v2_PDMVRELVALS156-v1/ALCARECO`) produced in (https://its.cern.ch/jira/browse/PDMVRELVALS-156), no tracks/vertices refit, errorscale = 1
+  - The corresponding BeamSpotOnline tag is: _BeamSpotOnlineObjects_Realistic25ns_13p6TeVCollisions_Early2022_v2_mc_
+
 ```
 X0           = 0.100659 +/- 9.73655e-06 [cm]
 Y0           = -0.0150098 +/- 9.5722e-06 [cm]
