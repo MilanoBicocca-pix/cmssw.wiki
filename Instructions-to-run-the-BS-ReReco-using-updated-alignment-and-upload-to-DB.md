@@ -41,7 +41,7 @@
   * once you have the BS per IoV, produce the sqlite file with the command
   ```
   cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
-  python createPayload.py -I lumibase -t TAG_NAME -d YOUR_DIR_WITH_INPUT_FILES -O YOUR_OUTPUT_DIR   
+  python3 createPayload.py -I lumibase -t TAG_NAME -d YOUR_DIR_WITH_INPUT_FILES -O YOUR_OUTPUT_DIR   
   ```
   * the .db file will be created in the folder YOUR_OUTPUT_DIR/lastPayloads
   * you can check if its content is the right one by doing
