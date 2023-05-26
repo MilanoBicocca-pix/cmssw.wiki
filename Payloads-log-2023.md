@@ -11,7 +11,6 @@
 - **BeamSpotObjects_Realistic25ns_13p6TeVCollisions_EOY2022_v2_mc** ([CondDB link](https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/BeamSpotObjects_Realistic25ns_13p6TeVCollisions_EOY2022_v2_mc) - [PayloadInspector](https://cern.ch/go/lww6)) <br>
 BeamSpot as measured on CMSSW_13_1_0_pre1 relval produced in (https://its.cern.ch/jira/browse/PDMVRELVALS-186), no tracks/vertices refit, errorscale = 0.9, all PVs included.
   - The corresponding BeamSpotOnline tag is: _BeamSpotObjects_Realistic25ns_13p6TeVCollisions_EOY2022_v2_mc_
-  - Inclusion in GTs and CMSSW still to be made
   ```
   X0           = 0.102836 +/- 9.06659e-06 [cm]
   Y0           = -0.0167716 +/- 8.90285e-06 [cm]
@@ -22,3 +21,11 @@ BeamSpot as measured on CMSSW_13_1_0_pre1 relval produced in (https://its.cern.c
   Beam width X = 0.000761394 +/- 8.7289e-06 [cm]
   Beam width Y = 0.000754527 +/- 8.7289e-06 [cm]
   ```
+
+***
+## Run 3 2023 MC production (13.6 TeV)
+
+### Vertex smearing
+- **BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2023_v0_mc** ([CondDB link](https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2023_v0_mc) - [PayloadInspector](https://cern.ch/go/Rbg6))
+  - Beamspot for 2023 MC at 13.6 TeV, in sync with the Realistic25ns13p6TeVEarly2023Collision_ VtxSmearing scenario (introduced in [PR#41719](https://github.com/cms-sw/cmssw/pull/41719))
+
