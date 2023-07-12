@@ -28,4 +28,5 @@ BeamSpot as measured on CMSSW_13_1_0_pre1 relval produced in (https://its.cern.c
 ### Vertex smearing
 - **BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2023_v0_mc** ([CondDB link](https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/BeamSpotObjects_Realistic25ns_13p6TeVCollisions_Early2023_v0_mc) - [PayloadInspector](https://cern.ch/go/Rbg6))
   - Beamspot for 2023 MC at 13.6 TeV, in sync with the Realistic25ns13p6TeVEarly2023Collision_ VtxSmearing scenario (introduced in [PR#41719](https://github.com/cms-sw/cmssw/pull/41719))
+  - BSOnline tag: **BeamSpotOnlineObjects_Realistic25ns_13p6TeVCollisions_Early2023_v0_mc** ([CondDB link](https://cms-conddb.cern.ch/cmsDbBrowser/list/Prod/tags/BeamSpotOnlineObjects_Realistic25ns_13p6TeVCollisions_Early2023_v0_mc) - [PayloadInspector](https://cern.ch/go/zXs7))
 
