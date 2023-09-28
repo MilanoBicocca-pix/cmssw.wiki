@@ -27,10 +27,18 @@ git clone https://github.com/MilanoBicocca-pix/BeamspotTools.git
 cd $CMSSW_BASE/src
 scram b -r -j8
 ```
-
 The *uncertainty* python module is used in some scripts. It should be included in recent CMSSW releases, if not:
 ```bash
 pip install --user uncertainties
+```
+**! IMPORTANT NOTE !** <br>
+The `RecoVertex/BeamSpotProducer/script/createPayload.py` script is not yet updated in the official CMSSW (will be included starting from CMSSW_13_3_0), so you need to cherry pick it using:
+```bash
+git remote add francescobrivio-CMSSW git@github.com:francescobrivio/cmssw.git
+git fetch francescobrivio-CMSSW alca-fix_BS_tools_FTV
+git cherry-pick f9d5bf207de2030838643e7cc8712e04eff69469
+cd $CMSSW_BASE/src
+scram b -r -j8
 ```
 
 ## BeamSpot fit
@@ -118,7 +126,7 @@ Hence you'll need to create *only two payloads* (for BS and BSOnline) and then _
 
 To create the payloads (*.db* files):
 
-#### OFFLINE (BeamSpotObject):
+#### OFFLINE BS (BeamSpotObject):
 To convert the *.txt* file to a *.db* file use [createPayload.py](https://github.com/cms-sw/cmssw/blob/master/RecoVertex/BeamSpotProducer/scripts/createPayload.py) with:
 ```bash
 cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
@@ -159,7 +167,7 @@ where:
 - **PLOT NAME** is one of the plots listed [here](https://github.com/cms-sw/cmssw/blob/8efd9066d4ee46f7a38c081290a6e4895edcf0f5/CondCore/BeamSpotPlugins/plugins/BeamSpot_PayloadInspector.cc#L118-L125)
 - **rawSince** is the since of the first and last payloads in your tag. You can get them from the `conddb list` command above.
 
-#### ONLINE (BeamSpotOnlineObject):
+#### ONLINE BS (BeamSpotOnlineObject):
 [TO BE UPDATED...COMING SOON!]
 To convert the *.txt* file to a *.db* file use [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py). The online record**s** to be updated are BeamSpotOnlineHLTObjectsRcd **AND** BeamSpotOnlineLegacyObjectsRcd
 
