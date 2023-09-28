@@ -154,7 +154,9 @@ where:
 To convert the *.txt* file to a *.db* file use [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py). The online record**s** to be updated are BeamSpotOnlineHLTObjectsRcd **AND** BeamSpotOnlineLegacyObjectsRcd
 
 ## Payload Upload
-Once the payloads/tags content have been inspected you can proceed with the DB upload (and subsequently the queueing) following the instruction given in this [AlCaDB tutorial talk](https://indico.cern.ch/event/1026459/#3-upload-of-new-payloads-and-i).
+Once the payloads/tags content have been inspected you can proceed with the DB upload (and subsequently the queueing) following the instruction given in this [AlCaDB tutorial talk](https://indico.cern.ch/event/1026459/#3-upload-of-new-payloads-and-i).<br>
+
+Remember that the BeamSpotOnline tag created should be queued twice to each (HLT/Express/Prompt) Queue: once selecting `BeamSpotOnlineHLTObjectsRcd` and a second time selecting `BeamSpotOnlineLegacyObjectsRcd`!
 
 ## Example
 We want to fit the beamspot on ALCARECO files for run 370772 of 2023D, updating the tracker alignemtn tag to *TrackerAlignment_collisions23_forHLT_v5*. We will use a single local file from the */StreamExpress/Run2023D-TkAlMinBias-Express-v2/ALCARECO* dataset (to run on the full run, use *--dataset=dataset_name* instead of *--inputFiles*)
