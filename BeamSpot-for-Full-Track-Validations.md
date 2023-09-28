@@ -32,11 +32,12 @@ The *uncertainty* python module is used in some scripts. It should be included i
 pip install --user uncertainties
 ```
 **! IMPORTANT NOTE !** <br>
-The `RecoVertex/BeamSpotProducer/script/createPayload.py` script is not yet updated in the official CMSSW (will be included starting from CMSSW_13_3_0), so you need to cherry pick it using:
+Two script are not yet updated in the official CMSSW (will be included starting from CMSSW_13_3_0 as soon as [PR#42909](https://github.com/cms-sw/cmssw/pull/42909) is merged), so for the moment you need to cherry pick two commits using this recipe:
 ```bash
 git remote add francescobrivio-CMSSW git@github.com:francescobrivio/cmssw.git
 git fetch francescobrivio-CMSSW alca-fix_BS_tools_FTV
 git cherry-pick f9d5bf207de2030838643e7cc8712e04eff69469
+git cherry-pick a453b6e8d20e8666b707c2df0e586f9290065e4c
 cd $CMSSW_BASE/src
 scram b -r -j8
 ```
@@ -168,8 +169,8 @@ where:
 - **rawSince** is the since of the first and last payloads in your tag. You can get them from the `conddb list` command above.
 
 #### ONLINE BS (BeamSpotOnlineObject):
-[TO BE UPDATED...COMING SOON!]
-To convert the *.txt* file to a *.db* file use [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py). The online record**s** to be updated are BeamSpotOnlineHLTObjectsRcd **AND** BeamSpotOnlineLegacyObjectsRcd
+To create the BeamSpotOnlineObject you can simply start from the BeamSpotObject created in the step above and convert it to the BeamSpotOnlineObject using the following script:
+ - [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py): configure properly the (self-explanatory) command-line options with input and output tag name, start run and lumi...
 
 ## Payload Upload
 Once the payloads/tags content have been inspected you can proceed with the DB upload (and subsequently the queueing) following the instruction given in this [AlCaDB tutorial talk](https://indico.cern.ch/event/1026459/#3-upload-of-new-payloads-and-i).<br>
