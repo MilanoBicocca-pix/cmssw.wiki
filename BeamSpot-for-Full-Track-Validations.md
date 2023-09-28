@@ -131,9 +131,18 @@ where:
 - **--merged** allows to create multiple BeamSpot payloads from a single txt file
 
 The .db file will be created in the folder `YOUR_OUTPUT_DIR/lastPayloads`.<br>
-You can check its content with standard `conddb` tools, e.g.:
+By default the `createPayload.py` script will create a db file with a name such as:
+```
+[TAG_NAME]@0ec61b7c-5e04-11ee-8c8f-fa163e00a47b.db
+```
+It's a good practice to avoid '@' in the .db filename before uploading it to the DB, so you can simply rename it with:
 ```bash
-conddb --db [YOUR DB FILE] list [TAG_NAME]
+mv [TAG_NAME]@0ec61b7c-5e04-11ee-8c8f-fa163e00a47b.db [TAG_NAME].db
+```
+
+Now you can check its content with standard `conddb` tools, e.g.:
+```bash
+conddb --db [YOUR_DB_FILE] list [TAG_NAME]
 ```
 Or looking at the plots on the [PayloadInspector on the Browser](https://cms-conddb.cern.ch/cmsDbBrowser/payload_inspector/Prod) (after uploading the tag to the DB) or plotting it with the command-line tool with:
 ```bash
