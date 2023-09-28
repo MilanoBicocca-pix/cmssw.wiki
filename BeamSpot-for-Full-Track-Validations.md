@@ -21,6 +21,7 @@ cmsenv
 Fetch the BeamSpot tools and compile
 ```bash
 git cms-addpkg RecoVertex/BeamSpotProducer
+git cms-addpkg CondTools/BeamSpot
 cd RecoVertex/BeamSpotProducer/python
 git clone https://github.com/MilanoBicocca-pix/BeamspotTools.git
 cd $CMSSW_BASE/src
@@ -117,7 +118,7 @@ Hence you'll need to create *only two payloads* (for BS and BSOnline) and then _
 
 To create the payloads (*.db* files):
 
-#### OFFLINE:
+#### OFFLINE (BeamSpotObject):
 To convert the *.txt* file to a *.db* file use [createPayload.py](https://github.com/cms-sw/cmssw/blob/master/RecoVertex/BeamSpotProducer/scripts/createPayload.py) with:
 ```bash
 cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
@@ -149,7 +150,7 @@ where:
 - **PLOT NAME** is one of the plots listed [here](https://github.com/cms-sw/cmssw/blob/8efd9066d4ee46f7a38c081290a6e4895edcf0f5/CondCore/BeamSpotPlugins/plugins/BeamSpot_PayloadInspector.cc#L118-L125)
 - **rawSince** is the since of the first and last payloads in your tag. You can get them from the `conddb list` command above.
 
-#### ONLINE
+#### ONLINE (BeamSpotOnlineObject):
 [TO BE UPDATED...COMING SOON!]
 To convert the *.txt* file to a *.db* file use [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py). The online record**s** to be updated are BeamSpotOnlineHLTObjectsRcd **AND** BeamSpotOnlineLegacyObjectsRcd
 
