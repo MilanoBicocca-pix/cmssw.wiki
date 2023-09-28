@@ -2,10 +2,16 @@
 
 These instructions explain how to fit a new BeamSpot in a given run, alignment and release, and how to create a new payload from the fit results to be included in Global Tag, with focus especially on Full Track Validations (FTV). An example is reported at the end.
 
+**Table of Contents:**
+- [Workspace setup](https://github.com/MilanoBicocca-pix/cmssw/wiki/BeamSpot-for-Full-Track-Validations/_edit#workspace-setup)
+- [BeamSpot fit](https://github.com/MilanoBicocca-pix/cmssw/wiki/BeamSpot-for-Full-Track-Validations/_edit#beamspot-fit)
+- [BeamSpot plot](https://github.com/MilanoBicocca-pix/cmssw/wiki/BeamSpot-for-Full-Track-Validations/_edit#beamspot-plot)
+- [Payload Creation](https://github.com/MilanoBicocca-pix/cmssw/wiki/BeamSpot-for-Full-Track-Validations/_edit#payload-creation)
+- [Payload Upload](https://github.com/MilanoBicocca-pix/cmssw/wiki/BeamSpot-for-Full-Track-Validations/_edit#payload-upload)
+- [Example](https://github.com/MilanoBicocca-pix/cmssw/wiki/BeamSpot-for-Full-Track-Validations/_edit#example)
+
 ## Workspace setup
-
 Download your favourite CMSSW release, e.g. *13_2_0*
-
 ```bash
 cmsrel CMSSW_13_2_0
 cd CMSSW_13_2_0/src
@@ -13,7 +19,6 @@ cmsenv
 ```
 
 Fetch the BeamSpot tools and compile
-
 ```bash
 git cms-addpkg RecoVertex/BeamSpotProducer
 cd RecoVertex/BeamSpotProducer/python
@@ -23,13 +28,11 @@ scram b -r -j8
 ```
 
 The *uncertainty* python module is used in some scripts. It should be included in recent CMSSW releases, if not:
-
 ```bash
 pip install --user uncertainties
 ```
 
 ## BeamSpot fit
-
 The BeamSpot fit is configured by the [BeamFit_custom_workflow.py](https://github.com/MilanoBicocca-pix/BeamspotTools/blob/master/test/BeamFit_custom_workflow.py) file, which is an extension  of the standard *BeamFit_\*_Workflow.py* configuration files. To run the fit:
 
 ```bash
@@ -74,49 +77,86 @@ A file with the "_filelist.txt" prefix is also created. It contains the list of 
     * ZeroBias (RAW) or StreamExpress (FEVT or TkAlMinBias ALCARECO)
     * StreamExpressAlignment (FEVT or TkAlMinBias ALCARECO)
     * Eventually also JetMET can be used (although it was never tested in Run 3, while the _JetHT_ was used sometimes in Run 2)
-* The track collection from *ALCARECO* is *ALCARECOTkAlMinBias*, for *RAW* (and *FEVT*) the label is *generalTracks*.  
+* The track collection for *ALCARECO* is *ALCARECOTkAlMinBias*, for *RAW* (and *FEVT*) the label is *generalTracks*.  
 * Other parameters of the fitter are present in the configuration file and usually there is no need to modify them.  
-* by default, the fit is run on *five* lumisections (similar to the online BeamSpot workflow). This can be changed by editing the parameters (note: set them equal).  
-* if a track refit is done and the alignment is not changed, the BeamSpot result will still be different. This is because, in such case, the configuration introduces additional cuts on the PVs.
-* the fitter appends the results of the fit to the *.txt* file live, thread safety is **NOT** guaranteed.
+* By default, the fit is run on *five lumisections* (similar to the online BeamSpot workflow). This can be changed by editing the parameters (note: set them equal).  
+* If a track refit is done and the alignment is not changed, the BeamSpot result will still be different. This is because, in such case, the configuration introduces additional cuts on the PVs.
+* The fitter appends the results of the fit to the *.txt* file live, thread safety is **NOT** guaranteed.
 
 ## BeamSpot plot
+* The plotting script is a work in progress. At the moment it can plot a single file in a format good for check-ups (bs parameter vs. time).
+* This script does not work with any CMSSW release. Python 3 is required. All the modules used should be available in the default python3 distribution, except [ROOT](https://root.cern/).  
+* [auth-get-sso-cookie](https://gitlab.cern.ch/authzsvc/tools/auth-get-sso-cookie) is required. This is available by default on lxplus or can be installed user-side following the instructions of the repo.  
+* A valid _kerberos_ ticket is required to download data from OMS.
 
-**NOTE** the plotting script is a work in progress. At the moment it can plot a single file in a format good for check-ups (bs parameter vs. time).
-**NOTE** this script does not work with any CMSSW release. Python 3 is required. All the modules used should be available in the default python3 distribution, except [ROOT](https://root.cern/).  
-**NOTE** [auth-get-sso-cookie](https://gitlab.cern.ch/authzsvc/tools/auth-get-sso-cookie) is required. This is available by default on lxplus or can be installed user-side following the instructions of the repo.  
-**NOTE** a valid kerberos ticket is required to download data from OMS.
-
-To plot the results, run [plotFromTxt.py](plot/plotFromTxt.py):
+To plot the results, run [plotFromTxt.py](https://github.com/MilanoBicocca-pix/BeamspotTools/blob/master/plot/plotFromTxt.py):
 
 ```bash
 python3 plotFromTxt.py --input input_file_list --output output_dir --streams 5 [--canfail]
 ```
 
 where 
-- *--input* is the list of input *.txt* files produced by the BeamSpotProducer (*NOTE* currently works with a single file)
-- *--output* is the output directory
-- *--streams* is the number of parallel requests made to OMS (default: 1)
-- *--canfail* is a boolean which allows to select failed BS fits (type!=2 in the *.txt* file) (default: false)
+- **--input** is the list of input *.txt* files produced by the BeamSpotProducer (*NOTE* currently works with a single file)
+- **--output** is the output directory
+- **--streams** is the number of parallel requests made to OMS (default: 1)
+- **--canfail** is a boolean which allows to select failed BS fits (type!=2 in the *.txt* file) (default: false)
 
 The script will communicate with OMS to fetch date information for each lumisection and other paramters of the fill. This may take some time, depending on the number of lumisections selected.  
-The script will create the output directory and plot the beam spot parameters as a function of time (run / lumisection) in epoch format.
+The script will create the output directory and plot the BeamSpot parameters as a function of time (run / lumisection) in epoch format.
 
-## payload creation
+## Payload Creation
+For an FTV, two different BeamSpot objects are required (which are mapped to three BeamSpot Records, with *no label* in the GT):
 
-There are three records where the BS information are stored
-- *BeamSpotObjectRcd* used offline
-- *BeamSpotOnlineHLTObjectsRcd* used online
-- *BeamSpotOnlineLegacyObjectsRcd* used online
-All the three records should be updated before a FTV.
+|Object Type          |Record Name                    |Label in GT |
+|---------------------|-------------------------------|------------|
+|BeamSpotObject       |BeamSpotObjectRcd              | -          |
+|BeamSpotOnlineObject |BeamSpotOnlineHLTObjectsRcd    | -          |
+|BeamSpotOnlineObject |BeamSpotOnlineLegacyObjectsRcd | -          |
 
-Then, to create pb files:
+Hence you'll need to create *only two payloads* (for BS and BSOnline) and then _queue_ the same BSOnline object two times, one for each record.
 
-- **OFFLINE:** To convert the *.txt* file to a *.db* file use [write2DB.py](https://github.com/cms-sw/cmssw/blob/master/RecoVertex/BeamSpotProducer/test/write2DB.py) following the instructions [here](https://github.com/MilanoBicocca-pix/cmssw/wiki/BS-parameters-for-MC-production-&-upload-to-CondDB#step3-prepare-the-payload). The offline record is *BeamSpotObjectRcd*.
-- **ONLINE:** To convert the *.txt* file to a *.db* file use [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py). The online record**s** to be updated are BeamSpotOnlineHLTObjectsRcd **AND** BeamSpotOnlineLegacyObjectsRcd
+To create the payloads (*.db* files):
 
-## example
+#### OFFLINE:
+To convert the *.txt* file to a *.db* file use [createPayload.py](https://github.com/cms-sw/cmssw/blob/master/RecoVertex/BeamSpotProducer/scripts/createPayload.py) with:
+```bash
+cd $CMSSW_BASE/src/RecoVertex/BeamSpotProducer/scripts/
+python3 createPayload.py -I lumibase -t TAG_NAME -d YOUR_DIR_WITH_INPUT_FILES/YOUR_TXT_FILE -O YOUR_OUTPUT_DIR --merged
+```
+where:
+- **TAG_NAME** is the name of the tag you will produce
+- **YOUR_DIR_WITH_INPUT_FILES/YOUR_TXT_FILE** is the full path and name of the txt file with the BeamSpot fits
+- **YOUR_OUTPUT_DIR** is the target directory where the db file will be created
+- **--merged** allows to create multiple BeamSpot payloads from a single txt file
 
+The .db file will be created in the folder `YOUR_OUTPUT_DIR/lastPayloads`.<br>
+You can check its content with standard `conddb` tools, e.g.:
+```bash
+conddb --db [YOUR DB FILE] list [TAG_NAME]
+```
+Or looking at the plots on the [PayloadInspector on the Browser](https://cms-conddb.cern.ch/cmsDbBrowser/payload_inspector/Prod) (after uploading the tag to the DB) or plotting it with the command-line tool with:
+```bash
+getPayloadData.py \
+  --plugin pluginBeamSpot_PayloadInspector \
+  --plot [PLOT NAME] \
+  --tag [TAG_NAME] \
+  --time_type Lumi \
+  --iovs '{"start_iov": "[FIRST rawSince]", "end_iov": "[LAST rawSince]"}' \
+  --db sqlite:[YOUR_DB_FILE] \
+  --test
+```
+where:
+- **PLOT NAME** is one of the plots listed [here](https://github.com/cms-sw/cmssw/blob/8efd9066d4ee46f7a38c081290a6e4895edcf0f5/CondCore/BeamSpotPlugins/plugins/BeamSpot_PayloadInspector.cc#L118-L125)
+- **rawSince** is the since of the first and last payloads in your tag. You can get them from the `conddb list` command above.
+
+#### ONLINE
+[TO BE UPDATED...COMING SOON!]
+To convert the *.txt* file to a *.db* file use [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py). The online record**s** to be updated are BeamSpotOnlineHLTObjectsRcd **AND** BeamSpotOnlineLegacyObjectsRcd
+
+## Payload Upload
+Once the payloads/tags content have been inspected you can proceed with the DB upload (and subsequently the queueing) following the instruction given in this [AlCaDB tutorial talk](https://indico.cern.ch/event/1026459/#3-upload-of-new-payloads-and-i).
+
+## Example
 We want to fit the beamspot on ALCARECO files for run 370772 of 2023D, updating the tracker alignemtn tag to *TrackerAlignment_collisions23_forHLT_v5*. We will use a single local file from the */StreamExpress/Run2023D-TkAlMinBias-Express-v2/ALCARECO* dataset (to run on the full run, use *--dataset=dataset_name* instead of *--inputFiles*)
 
 ```bash
