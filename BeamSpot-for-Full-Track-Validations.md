@@ -170,7 +170,7 @@ where:
 
 #### ONLINE BS (BeamSpotOnlineObject):
 To create the BeamSpotOnlineObject you can simply start from the BeamSpotObject created in the step above and convert it to the BeamSpotOnlineObject using the following script:
- - [BeamSpotOnlineRecordsWriter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineRecordsWriter_cfg.py): configure properly the (self-explanatory) command-line options with input and output tag name, start run and lumi...
+ - [BeamSpotOnlineFromOfflineConverter_cfg.py](https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotOnlineFromOfflineConverter_cfg.py): configure properly the (self-explanatory) command-line options with input and output tag name, start run and lumi...
 
 ## Payload Upload
 Once the payloads/tags content have been inspected you can proceed with the DB upload (and subsequently the queueing) following the instruction given in this [AlCaDB tutorial talk](https://indico.cern.ch/event/1026459/#3-upload-of-new-payloads-and-i).<br>
