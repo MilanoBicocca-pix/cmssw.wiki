@@ -57,6 +57,8 @@ cmsRun BeamFit_custom_workflow.py                    \
   tracks="collection_name"                           \
   updateGT="record1:tag1:label1,record2:tag2:label2" \
   localPL="sqlite_file:/path/to/local/file"          \
+  updateGTfromCondDB="record1:tag1:label1,record2:tag2:label2" \
+  updateGTfromLocalDB="file1.db:record1:tag1:label1,file2.db:record2:tag2:label2" \
   saveRootFiles=bool
 ```
 
@@ -69,7 +71,8 @@ where:
 - **storePrepend** in case files should be fetched from a specific store (default: '' - auto)
 - **highPurity** decides whether to use a high purity track selection (default: false)
 - **tracks** is the input track collection, which depends on the type of input dataset (default: generalTracks)
-- **updateGT** is used to update records, tags and labels in the Global Tag. Defined in the form "record1:tag1:label1,record2:tag2:label2,[...]".
+- **updateGTfromCondDB** is used to update records, tags and labels in the Global Tag _when the conditions are read from CondDB_. Defined in the form "record1:tag1:label1,record2:tag2:label2,[...]".
+- **updateGTfromLocalDB** is used to update records, tags and labels in the Global Tag _when the conditions are read from a local DB file_. Defined in the form "file1:record1:tag1:label1,file2:record2:tag2:label2,[...]".
 - **localPL** is used to specify a local payload for updating the GT. **NOTE** works only when *--updateGT* is set.
 - **saveRootFile** decides whether to save the fit results to a *.root* file. Usually needed only for debugging.
 
@@ -189,7 +192,7 @@ cmsRun BeamFit_custom_workflow.py         \
   globalTag="130X_dataRun3_Express_v3"      \
   tracks=ALCARECOTkAlMinBias                \
   refit=True                                \
-  updateGT="TrackerAlignmentRcd:TrackerAlignment_collisions23_forHLT_v5:"
+  updateGTfromCondDB="TrackerAlignmentRcd:TrackerAlignment_collisions23_forHLT_v5:"
 ```
 The result can be compared to running without the *--updateGT* argument to see the effect of the new alignment.  
   
