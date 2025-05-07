@@ -26,7 +26,7 @@ PCL fits:
 
 ```
 ssh lxplus@[USERNAME].cern.ch
-ls /eos/cms/store/unmerged/tier0_harvest/2022/HPBSFit_Run*.txt
+ls /eos/cms/tier0/store/unmerged/tier0_harvest/{year}/HPBSFit_Run*.txt
 ```
 
 - use this script to extract payloads from tag: https://github.com/cms-sw/cmssw/blob/master/CondTools/BeamSpot/test/BeamSpotRcdRead_cfg.py
