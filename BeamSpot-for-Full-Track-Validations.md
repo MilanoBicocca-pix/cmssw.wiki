@@ -87,9 +87,9 @@ A file with the "_filelist.txt" prefix is also created. It contains the list of 
 
 ### Inputs files
 Input files can be specified with three different options:
-1. Pass a txt file containing the list of files to be processed with '--inputFilesTxt'
-2. Pass a specify run/LS range with '--runs' (see above for details)
-3. Pass directly a list of input root files to be processed with '--inputFiles'
+1. Pass a txt file containing the list of files to be processed, e.g. `inputFilesTxt="path/to/my_file_list.txt"`
+2. Pass a specify run/LS range, e.g. `runs="403775:1701-403775:1850"`
+3. Pass directly a list of input root files to be processed, e.g. `inputFiles="file1.root,file2.root"`
 
 If multiple options are used the precedence used is the one listed above.
 
