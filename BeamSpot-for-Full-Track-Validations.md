@@ -32,7 +32,7 @@ The *uncertainty* python module is used in some scripts. It should be included i
 pip install --user uncertainties
 ```
 **! IMPORTANT NOTE !** <br>
-Two script are not yet updated in the official CMSSW (will be included starting from CMSSW_13_3_0 as soon as [PR#42909](https://github.com/cms-sw/cmssw/pull/42909) is merged), so for the moment you need to cherry pick two commits using this recipe:
+If you are using a release < CMSSW_13_3_0 you'll need to cherry pick two commits using the following recipe:
 ```bash
 git remote add francescobrivio-CMSSW git@github.com:francescobrivio/cmssw.git
 git fetch francescobrivio-CMSSW alca-fix_BS_tools_FTV
@@ -41,6 +41,7 @@ git cherry-pick a453b6e8d20e8666b707c2df0e586f9290065e4c
 cd $CMSSW_BASE/src
 scram b -r -j8
 ```
+These commits (from [PR#42909](https://github.com/cms-sw/cmssw/pull/42909)) have been included in the official release starting from CMSSW_13_3_0.
 
 ## BeamSpot fit
 The BeamSpot fit is configured by the [BeamFit_custom_workflow.py](https://github.com/MilanoBicocca-pix/BeamspotTools/blob/master/test/BeamFit_custom_workflow.py) file, which is an extension  of the standard *BeamFit_\*_Workflow.py* configuration files. To run the fit:
@@ -77,12 +78,21 @@ where:
 - **saveRootFile** decides whether to save the fit results to a *.root* file. Usually needed only for debugging.
 
 *<sup>(\*)</sup>&nbsp;&nbsp;&nbsp;the argument is mandatory*  
-*<sup>(\*\*)</sup>&nbsp;the argument or --inputFiles is mandatory*  
+*<sup>(\*\*)</sup>&nbsp;the argument or --inputFiles is mandatory*
 
 The result of the fit will be a *.txt* file containing the list of runs and the fit results in some format **not** compatible with the CMS database (see below how to convert this file to a *.db* file).  
 If the *saveRootFile* argument is set to *true*, a *.root* file will be created containing the fit results. Both the *.txt* and *.root* file name are set by the *jobName* argument.   
 A file with the "_filelist.txt" prefix is also created. It contains the list of files used in the fit (**NOTE**: if specific lumisections are analyzed by setting the *runs* argument, the fitter might consume more files than needed as there is no way to fetch single lumisections from DAS. These files will also appear in this list but their content will be skipped).  
 (NOT YET) A file with the "_cfg.py" prefix will be written and will contain the full configuration of the job.
+
+### Inputs files
+Input files can be specified with three different options:
+1. Pass a txt file containing the list of files to be processed with '--inputFilesTxt'
+2. Pass a specify run/LS range with '--runs' (see above for details)
+3. Pass directly a list of input root files to be processed with '--inputFiles'
+
+If multiple options are used the precedence used is the one listed above.
+
 
 ### Tips from the experts
 * Remember that the BeamSpot is _defined_ only in collisions (no BS during cosmics...)
